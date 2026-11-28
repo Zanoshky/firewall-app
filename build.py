@@ -59,6 +59,13 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.117</h2>
+    <ul>
+      <li>Opens faster.</li>
+      <li>Fixed lookup replies with large records and some address reading mistakes.</li>
+      <li>The block lists page no longer stalls.</li>
+      <li>Screens change more smoothly.</li>
+    </ul>
     <h2>New in 1.116</h2>
     <ul>
       <li>App details open smoothly on slower phones: app icons load in the background.</li>
