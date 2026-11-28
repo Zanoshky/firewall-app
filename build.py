@@ -59,6 +59,10 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.118</h2>
+    <ul>
+      <li>Tracker lists now refresh every day, and you can choose Wi-Fi only or Wi-Fi and mobile data.</li>
+    </ul>
     <h2>New in 1.117</h2>
     <ul>
       <li>Opens faster.</li>
@@ -168,7 +172,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>In Rules, on the Your domain rules tab. A block list and an allow list for ordinary websites, separate from the tracker lists. A rule covers the domain and everything under it, so blocking google.com also blocks www.google.com and mail.google.com. The more specific rule wins, so you can block a domain and allow one name inside it. Rules apply at once, for every app set to Filtered. Names in any script work, like bücher.de; a name can be up to 253 characters.</p>
     <p>Free: 3 rules, block and allow together, whether you add them here, from Activity or from an app's page. Pro: as many as you like, and wildcards. A star anywhere else, like <code>ads.*</code> or <code>*tracker*</code>, matches any text in its place.</p>
     <h2>Tracker lists</h2>
-    <p>In Rules, on the Tracker lists tab. Every lookup is checked against known tracker, ad and fingerprinting domains. The bundled list works out of the box. With Pro you can add the community lists (HaGeZi, OISD, 1Hosts, Steven Black, AdGuard), refresh them, or add your own list by its https link: a hosts file, a plain list of domains, or an adblock style list. Lists are downloaded once and kept on the phone; the page shows how many names they hold and the memory they take. Refresh weekly, on by default, downloads your lists again once a week on unmetered Wi-Fi only, and any failure keeps the copy you have. Anything a list gets wrong can be undone with an allow rule in Your domain rules.</p>
+    <p>In Rules, on the Tracker lists tab. Every lookup is checked against known tracker, ad and fingerprinting domains. The bundled list works out of the box. With Pro you can add the community lists (HaGeZi, OISD, 1Hosts, Steven Black, AdGuard), refresh them, or add your own list by its https link: a hosts file, a plain list of domains, or an adblock style list. Lists are downloaded once and kept on the phone; the page shows how many names they hold and the memory they take. Refresh daily, on by default, downloads your lists again once a day, on Wi-Fi only unless you choose Wi-Fi and mobile data, and any failure keeps the copy you have. Anything a list gets wrong can be undone with an allow rule in Your domain rules.</p>
     <h2>Encrypted lookups (DNS over HTTPS)</h2>
     <p>In Settings, Protection, DNS, Encrypted lookups. Plain DNS shows your network every site you open. DNS over HTTPS encrypts the lookups. Google is free. With Pro you can pick Cloudflare, Quad9 or AdGuard, or type the address of any provider; Firewall tries a real lookup before it saves it. If the provider cannot be reached, Firewall falls back to the network's own resolver rather than leaving you with no answer.</p>
     <h2>Forced SafeSearch</h2>
