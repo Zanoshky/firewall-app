@@ -59,6 +59,11 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.119</h2>
+    <ul>
+      <li>Daily tracker list refresh has four choices: Off, Wi-Fi only, Wi-Fi and mobile data, or Any network.</li>
+      <li>Fixed a crash on phones that refuse Firewall's ongoing notification, and a rare crash in some languages.</li>
+    </ul>
     <h2>New in 1.118</h2>
     <ul>
       <li>Tracker lists now refresh every day. Pick Off, Wi-Fi only, Wi-Fi and mobile data (not while roaming) or Any network.</li>
@@ -123,7 +128,7 @@ INDEX = f'''    <p class="kicker">User guide</p>
     <h2>New in 1.91</h2>
     <ul>
       <li>A Setup guide in Settings that checks each step on the phone as you read, and a Pro tour that does the same for the Pro features.</li>
-      <li>Pro: the DNS Inspector, DNS guard, DNS through Tor with its own setup page, and a weekly refresh of your downloaded lists.</li>
+      <li>Pro: the DNS Inspector, DNS guard, DNS through Tor with its own setup page, and a daily refresh of your downloaded lists.</li>
       <li>Insider: Insights joins No VPN mode, Open doors and Automation.</li>
       <li>Activity shows a privacy score, charts and the countries your apps reach.</li>
       <li>You can block one domain for one app only, and add the widget from Settings.</li>
