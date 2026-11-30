@@ -59,6 +59,14 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.123</h2>
+    <ul>
+      <li>Removing a tracker list clears its names at once.</li>
+      <li>Lists that share names count once against the memory limit.</li>
+      <li>The built in tracker list is HaGeZi Light on one card. You can remove it, add it back and refresh it for free.</li>
+      <li>Pro can view and search the names in any list.</li>
+      <li>Even spacing on every screen.</li>
+    </ul>
     <h2>New in 1.119</h2>
     <ul>
       <li>Daily tracker list refresh has four choices: Off, Wi-Fi only, Wi-Fi and mobile data, or Any network.</li>
