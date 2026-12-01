@@ -59,6 +59,13 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.127</h2>
+    <ul>
+      <li>Insider buttons that cannot open Google Play say why under the tap. Where Google Play does not work, Firewall says purchases are not possible.</li>
+      <li>Fixed a rare crash at start on some Android 16 phones.</li>
+      <li>Tracker list cards use icon keys, and the download key shows the Pro lock.</li>
+      <li>Rules and Apps no longer leave a blank band at 200% text.</li>
+    </ul>
     <h2>New in 1.123</h2>
     <ul>
       <li>Removing a tracker list clears its names at once.</li>
