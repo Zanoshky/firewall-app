@@ -59,6 +59,15 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
+    <h2>New in 1.130</h2>
+    <ul>
+      <li>A Firewall controls widget with keys for Protection, Watch only and the Kill switch, and a Stopped today widget that lists the apps stopped most.</li>
+      <li>Two new Quick Settings tiles, Watch only and Kill switch.</li>
+      <li>The protection notification has Turn off, Watch only, Resume blocking and Open buttons, and hides host names on the lock screen.</li>
+      <li>Watch only and the Kill switch are part of Pro.</li>
+      <li>Chosen options show a blue border instead of a tick.</li>
+      <li>Restore purchase now says what Google Play answered.</li>
+    </ul>
     <h2>New in 1.127</h2>
     <ul>
       <li>Insider buttons that cannot open Google Play say why under the tap. Where Google Play does not work, Firewall says purchases are not possible.</li>
@@ -259,7 +268,9 @@ GUIDE = '''    <p class="kicker">Guide</p>
       <dt>Weekly summary (Pro)</dt><dd>Under Alerts and weekly summary. Once a week, a notification with what the firewall stopped and which tracker companies your apps went for.</dd>
       <dt>Backup and restore</dt><dd>Under History and backup. Saves how each app is handled, your domain rules, which tracker lists you downloaded, and your tracker and encryption settings, as plain JSON. Your passcode, your activity and your counters are never included. Restore here or on another phone.</dd>
       <dt>Privacy</dt><dd>Its own page. Firewall's promises (no ads, no tracking, no analytics, no account, no AI), then every permission it asks for and why. Location, contacts, camera and microphone are never asked for.</dd>
-      <dt>Add to Quick Settings</dt><dd>On the Widgets and tiles page. Android asks you to confirm, then the Firewall tile turns the firewall on or off from the swipe down panel and says its state under its name. Before Android 13 the page shows the manual way: swipe down twice, tap the pencil and drag Firewall into your tiles.</dd>
+      <dt>Add to Quick Settings</dt><dd>On the Widgets and tiles page. Android asks you to confirm, then the Firewall tile turns the firewall on or off from the swipe down panel and says its state under its name. Two more tiles, Watch only and Kill switch (Pro), sit on the same page. Before Android 13 the page shows the manual way: swipe down twice, tap the pencil and drag Firewall into your tiles.</dd>
+      <dt>Add the controls widget</dt><dd>On the Widgets and tiles page. A Firewall controls widget with keys for Protection, Watch only and the Kill switch. Watch only and the Kill switch are part of Pro.</dd>
+      <dt>Add the Stopped today widget</dt><dd>On the Widgets and tiles page. Lists the apps stopped most today.</dd>
       <dt>Add the widget</dt><dd>On the Widgets and tiles page. Pins the Firewall status widget to your home screen. It draws a ring of how many of today's lookups were stopped, with the count inside, and one key to turn the firewall on or off. If your launcher cannot add it from here, touch and hold an empty spot on the home screen, tap Widgets, then pick Firewall.</dd>
       <dt>About Firewall</dt><dd>The last row, a page of its own with the version and the credits.</dd>
       <dt>Self check</dt><dd>The first row inside Help and feedback. One row for each thing that could stop Firewall from working: whether it runs (or Watch only, or No VPN mode), the VPN permission, another VPN holding the slot, notifications, battery saving, the tracker lists (and how old the newest downloaded one is), encrypted lookups, Private DNS and the Kill switch. Each row has a tick, a ban sign or an info sign. The only thing it sends out is one test lookup of example.com to your own DNS over HTTPS provider, and only when encrypted lookups are on and Tor is not carrying them. Copy result puts the rows on the clipboard for a support mail. It holds no domain, no app name and no address that was looked up.</dd>
@@ -268,7 +279,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
       <dt>About</dt><dd>The version you have, and that Firewall has no server of its own.</dd>
     </dl>
     <h2>Always on</h2>
-    <p>Firewall starts again after a reboot and after an app update. The Quick Settings tile switches it from the notification shade, and respects App Lock. The Firewall status widget shows whether protection is on and what was stopped today.</p>
+    <p>Firewall starts again after a reboot and after an app update. The Quick Settings tile switches it from the notification shade, and respects App Lock. The protection notification has Turn off, Watch only, Resume blocking and Open buttons, and hides host names on the lock screen. The Firewall status widget shows whether protection is on and what was stopped today.</p>
     <p>Firewall never claims to protect you when it does not. While Private DNS sends lookups straight to its provider, Home, the notification and the widget say Not filtering; tap to fix it. If Android stops the firewall and it cannot come back, the switch goes off and a Firewall stopped notice asks you to turn it on again.</p>
     <h2>Requests from other apps</h2>
     <p>Netglow, our network scanner, runs no VPN of its own, so it asks Firewall. Any app may ask Firewall to block an app, but Firewall shows its own dialog first and nothing changes until you say yes. A request can only block, never let an app out again; change it back under Apps. While the firewall runs, Netglow can read the connection log, read only. No other app can, and Firewall checks Netglow by its name and its Google Play signature.</p>
