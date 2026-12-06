@@ -36,11 +36,22 @@
     <ol><li>Tap the Private DNS warning on Home.</li><li>Let Firewall switch it to Automatic while it runs, or set it yourself under Network and internet.</li></ol>
     <h2>A blocked app still gets online</h2>
     <p>It was already connected, or it connects straight to an address without a lookup.</p>
-    <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch (Android 13 or newer, with Shizuku).</li></ol>
+    <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch (Android 13 or newer, connected on this phone or with Shizuku).</li></ol>
     <h2>The Kill switch stopped after a restart</h2>
-    <p>Shizuku has to be started again after every restart; Firewall reminds you.</p>
-    <ol><li>Open Shizuku and tap Start.</li></ol>
+    <p>The connection has to be made again after every restart; Firewall reminds you. If you use Shizuku, open Shizuku and tap Start. If you paired on this phone (Android 12 or newer), turn Wireless debugging back on. On Android 10 and 11, run adb tcpip 5555 from a computer again.</p>
+    <ol><li>Open Settings, How Firewall blocks, Kill switch and look at the row for how you connect.</li><li>Turn on what it asks for until it reads Ready.</li></ol>
     <p>Until then, Blocked works the normal way.</p>
+    <h2>Pairing: the code is rejected</h2>
+    <p>The six digit code only works while the Pair device with pairing code box is open on the phone, and it changes each time that box opens.</p>
+    <ol><li>Open Wireless debugging, tap Pair device with pairing code, and leave that box open.</li><li>Pull down Firewall's notification, tap the box and type the six digits shown now.</li><li>Still rejected? Close the box, open it again for a fresh code and type that one.</li></ol>
+    <p>The phone has to be on Wi-Fi. Any Wi-Fi works, with or without internet.</p>
+    <h2>Pairing: a step is stuck after a restart</h2>
+    <p>Wireless debugging switches off when the phone restarts, so the steps go back to waiting.</p>
+    <ol><li>Open Settings, How Firewall blocks, Kill switch and tap Pair on this phone.</li><li>Turn Developer options and Wireless debugging back on, and join Wi-Fi.</li><li>Pair again if the pairing step asks for a code. The last step ticks when it is connected.</li></ol>
+    <h2>Android 10 or 11 asks to allow USB debugging</h2>
+    <p>That is the last step on Android 10 and 11. Android asks once for Firewall.</p>
+    <ol><li>Tick Always allow from this computer, then tap Allow.</li><li>If no question appears, run adb tcpip 5555 from a computer again. It has to be run once after each restart.</li></ol>
+    <p>Firewall connects within seconds after you allow it, and the row reads Ready.</p>
     <h2>The Tor row says Orbot is not running</h2>
     <p>Orbot stops when the phone restarts, unless Start Orbot on Boot is on. While Refuse lookups if Tor is down is on, no name is answered until it is back.</p>
     <ol><li>Open Orbot and tap Connect, then wait for Connected.</li><li>In Orbot, Settings, General: turn on Power User Mode and Start Orbot on Boot.</li><li>In Orbot 17.9, tapping Connect first asks to set alarms and to run in the background: allow both.</li><li>If Firewall stops when Orbot connects, Power User Mode is off: Orbot is using the VPN slot.</li></ol>

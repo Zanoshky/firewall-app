@@ -59,7 +59,14 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules: a block list holding graph.facebook.com and tiktok.com, 2 of 3 free rules used.", "Your domain rules")}
       {shot("trackers", "Tracker lists: tracker blocking on with 129 names loaded, 848 blocked, and the memory the lists take.", "Tracker lists")}
     </div>
-    <h2>New in 1.130</h2>
+    <h2>New in 1.134</h2>
+    <ul>
+      <li>Pair on this phone: Firewall can now pair wireless debugging by itself, a third way beside Shizuku and root. It works on Android 12 and newer. On Android 10 and 11, run adb tcpip 5555 from a computer.</li>
+      <li>The pairing notification no longer freezes the app after about 3 minutes on Android 14 and up.</li>
+      <li>The Developer options key opens the right Settings page on Xiaomi.</li>
+      <li>On Android 10 and 11, Firewall connects within seconds after you allow USB debugging.</li>
+    </ul>
+    <h2>Before that, in 1.130</h2>
     <ul>
       <li>A Firewall controls widget with keys for Protection, Watch only and the Kill switch, and a Stopped today widget that lists the apps stopped most.</li>
       <li>Two new Quick Settings tiles, Watch only and Kill switch.</li>
@@ -224,7 +231,10 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>In Settings, DNS, DNS rules. Use the network's DNS for local names keeps names like printer.local or router.lan, and Wi-Fi login pages, working. With Pro, Block DNS tunnelling refuses very long names and names that look like encoded data, and you can refuse record types such as ANY, TXT, NULL and HTTPS. Refused lookups show in Activity as blocked.</p>
     <h2>Kill switch (Pro)</h2>
     <p>In Settings, Protection, How Firewall blocks. The Kill switch row is on that page, under Normal. Normally Firewall stops a Blocked app by refusing every name it looks up. A few apps get past that by connecting straight to an address. With the Kill switch on, Android itself cuts a Blocked app off, so it cannot reach the internet at all, and a connection it already had stops at once. Filtered and Not filtered apps are not touched, and it costs no battery.</p>
-    <p>It needs Android 13 or newer and Shizuku, a free helper app. Android only lets its own system tools switch another app's internet off; Shizuku lends Firewall that one power without rooting the phone. Turn the switch on and the page shows one step at a time: get Shizuku, start it, allow Firewall. After a phone restart, open Shizuku and tap Start once; Firewall reminds you. Until then Blocked works the normal way.</p>
+    <p>It needs Android 13 or newer and a connection to Android's own tools. Under the Kill switch switch you choose how to connect: Connect on this phone (called Pair on this phone on Android 12 and newer), Shizuku, or root where the phone has it.</p>
+    <h2>Pair on this phone</h2>
+    <p>Open the gear at the top right of Home, then How Firewall blocks, then Kill switch. Pair on this phone needs no second app. On Android 12 and newer, four steps tick themselves as Android confirms them: Developer options on, On Wi-Fi, Type the pairing code, Connected. For the code, open Wireless debugging, tap Pair device with pairing code, and type the six digits into the box in Firewall's notification. On Android 10 and 11 there is no in-app pairing: the row is called Connect on this phone and the steps are Developer options on, Started from a computer (run adb tcpip 5555 once after each restart), Allow USB debugging (Android asks once; tick Always allow from this computer) and Connected. The row reads Ready once connected. No VPN mode (Insider) uses the same connection. After a phone restart, turn Wireless debugging on again (Android 12 and newer) or run adb tcpip 5555 again (Android 10 and 11).</p>
+    <p>Shizuku is a free helper app and the second way. Android only lets its own system tools switch another app's internet off; Shizuku lends Firewall that one power without rooting the phone. Turn the switch on and the page shows one step at a time: get Shizuku, start it, allow Firewall. After a phone restart, open Shizuku and tap Start once; Firewall reminds you. Until then Blocked works the normal way.</p>
     <p>Turning the Kill switch or the firewall off gives every app its connection back. A few parts of the phone are never cut off this way: Firewall and Shizuku, the network stack, calls, Settings, the launcher and Google Play services. An app that came with the phone is only cut off if you blocked it yourself. Shizuku also lets Firewall handle strict Private DNS without the adb command.</p>
     <h2>No VPN mode (Insider)</h2>
     <p>In Settings, Protection, open How Firewall blocks and pick Normal, Watch only or No VPN. In No VPN mode Firewall never starts its VPN, so your VPN slot stays free for another VPN app. Shizuku or root and Android's own firewall cut the apps you Blocked, the same way the Kill switch does, and the Kill switch turns on with it. Root works as well as Shizuku.</p>
@@ -295,7 +305,7 @@ FAQ = '''    <p class="kicker">Questions</p>
     <h2>An app or a site stopped working</h2>
     <p>Open Activity and look for its lookups marked as stopped. If the app itself is blocked, tap the entry and pick Allow, or tap Allow on the notice. Otherwise pick always allow for that name, or set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name the app needs, an allow rule in Rules, on the Your domain rules tab, undoes it.</p>
     <h2>I blocked an app, but it still works</h2>
-    <p>Close it and open it again: an app that was already running can hold on to what it opened earlier. An app that connects straight to an address, without looking up a name, cannot be stopped by a firewall that works on names. With Pro, the Kill switch stops those too (Android 13 or newer, with Shizuku).</p>
+    <p>Close it and open it again: an app that was already running can hold on to what it opened earlier. An app that connects straight to an address, without looking up a name, cannot be stopped by a firewall that works on names. With Pro, the Kill switch stops those too (Android 13 or newer, connected on this phone or with Shizuku).</p>
     <h2>It says Private DNS is in the way</h2>
     <p>With Private DNS set to a provider, Android sends every lookup straight there and the firewall never sees them. Tap the warning: Firewall can switch Private DNS to Automatic while it runs and put your setting back when you turn it off, or you can set it to Automatic or Off yourself under Network and internet. Turn on DNS over HTTPS in Firewall to keep lookups encrypted.</p>
     <h2>The firewall turned itself off</h2>
@@ -306,6 +316,8 @@ FAQ = '''    <p class="kicker">Questions</p>
     <p>Turn the firewall off first, so it puts your Private DNS setting back. If you uninstall it while it runs, set Private DNS back yourself under Network and internet.</p>
     <h2>Another app asked me to block an app</h2>
     <p>Apps like Netglow can ask Firewall to block an app. Firewall asks you in its own dialog, and a request can never unblock anything. Say no and nothing changes.</p>
+    <h2>Do I still need Shizuku?</h2>
+    <p>No. Shizuku is now one of three ways to connect. Firewall can pair wireless debugging by itself on Android 12 and newer, with no second app. On Android 10 and 11 it connects after you run adb tcpip 5555 from a computer. Root works too, where the phone has it. Pick one under Settings, How Firewall blocks, Kill switch. The Kill switch needs Android 13 or newer and Pro, and No VPN mode (Insider) uses the same connection.</p>
     <h2>Does it drain the battery?</h2>
     <p>Very little. Only the names your phone looks up pass through the app, never your traffic itself.</p>
     <h2>The data cap shows no data used</h2>
@@ -340,8 +352,14 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <h2>A daily mobile data cap (Pro)</h2>
     <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>Allow Usage access when Firewall asks.</li></ol>
     <h2>Cut an app off completely (Pro)</h2>
-    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal. Follow the steps: get Shizuku, start it, allow Firewall.</li></ol>
-    <p>Needs Android 13 or newer. After a restart, open Shizuku and tap Start once.</p>
+    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal. Pick how to connect: Pair on this phone, Shizuku or root, and follow the steps.</li></ol>
+    <p>Needs Android 13 or newer. After a restart, connect again: see the Pair on this phone recipes below, or open Shizuku and tap Start.</p>
+    <h2>Pair on this phone, Android 12 or newer</h2>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Type the pairing code, Connected.</li><li>Open Wireless debugging, tap Pair device with pairing code, and type the six digits into the box in Firewall's notification.</li></ol>
+    <p>No second app is needed. After a restart, turn Wireless debugging on again.</p>
+    <h2>Connect on this phone, Android 10 and 11</h2>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch, and pick Connect on this phone.</li><li>Turn Developer options and USB debugging on, plug the phone into a computer and run adb tcpip 5555.</li><li>When Android asks to allow USB debugging, tick Always allow from this computer and tap Allow.</li></ol>
+    <p>The row reads Ready once it is connected. Run adb tcpip 5555 again after each restart.</p>
     <h2>Send lookups through Tor (Pro)</h2>
     <ol><li>Install Orbot, open its Settings, General and turn on Power User Mode and Start Orbot on Boot.</li><li>Tap Connect in Orbot and wait for Connected. In Orbot 17.9 it first asks to set alarms and to run in the background: allow both.</li><li>In Firewall, turn on Encrypted lookups, then Settings, DNS, DNS rules, Send encrypted lookups through Tor.</li></ol>
     <p>The Pro tour, on the Pro and Insider page in Settings, checks every step for you.</p>
@@ -368,11 +386,22 @@ RUNBOOK = '''    <p class="kicker">Runbook</p>
     <ol><li>Tap the Private DNS warning on Home.</li><li>Let Firewall switch it to Automatic while it runs, or set it yourself under Network and internet.</li></ol>
     <h2>A blocked app still gets online</h2>
     <p>It was already connected, or it connects straight to an address without a lookup.</p>
-    <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch (Android 13 or newer, with Shizuku).</li></ol>
+    <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch (Android 13 or newer, connected on this phone or with Shizuku).</li></ol>
     <h2>The Kill switch stopped after a restart</h2>
-    <p>Shizuku has to be started again after every restart; Firewall reminds you.</p>
-    <ol><li>Open Shizuku and tap Start.</li></ol>
+    <p>The connection has to be made again after every restart; Firewall reminds you. If you use Shizuku, open Shizuku and tap Start. If you paired on this phone (Android 12 or newer), turn Wireless debugging back on. On Android 10 and 11, run adb tcpip 5555 from a computer again.</p>
+    <ol><li>Open Settings, How Firewall blocks, Kill switch and look at the row for how you connect.</li><li>Turn on what it asks for until it reads Ready.</li></ol>
     <p>Until then, Blocked works the normal way.</p>
+    <h2>Pairing: the code is rejected</h2>
+    <p>The six digit code only works while the Pair device with pairing code box is open on the phone, and it changes each time that box opens.</p>
+    <ol><li>Open Wireless debugging, tap Pair device with pairing code, and leave that box open.</li><li>Pull down Firewall's notification, tap the box and type the six digits shown now.</li><li>Still rejected? Close the box, open it again for a fresh code and type that one.</li></ol>
+    <p>The phone has to be on Wi-Fi. Any Wi-Fi works, with or without internet.</p>
+    <h2>Pairing: a step is stuck after a restart</h2>
+    <p>Wireless debugging switches off when the phone restarts, so the steps go back to waiting.</p>
+    <ol><li>Open Settings, How Firewall blocks, Kill switch and tap Pair on this phone.</li><li>Turn Developer options and Wireless debugging back on, and join Wi-Fi.</li><li>Pair again if the pairing step asks for a code. The last step ticks when it is connected.</li></ol>
+    <h2>Android 10 or 11 asks to allow USB debugging</h2>
+    <p>That is the last step on Android 10 and 11. Android asks once for Firewall.</p>
+    <ol><li>Tick Always allow from this computer, then tap Allow.</li><li>If no question appears, run adb tcpip 5555 from a computer again. It has to be run once after each restart.</li></ol>
+    <p>Firewall connects within seconds after you allow it, and the row reads Ready.</p>
     <h2>The Tor row says Orbot is not running</h2>
     <p>Orbot stops when the phone restarts, unless Start Orbot on Boot is on. While Refuse lookups if Tor is down is on, no name is answered until it is back.</p>
     <ol><li>Open Orbot and tap Connect, then wait for Connected.</li><li>In Orbot, Settings, General: turn on Power User Mode and Start Orbot on Boot.</li><li>In Orbot 17.9, tapping Connect first asks to set alarms and to run in the background: allow both.</li><li>If Firewall stops when Orbot connects, Power User Mode is off: Orbot is using the VPN slot.</li></ol>

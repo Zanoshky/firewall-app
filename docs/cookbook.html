@@ -42,8 +42,14 @@
     <h2>A daily mobile data cap (Pro)</h2>
     <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>Allow Usage access when Firewall asks.</li></ol>
     <h2>Cut an app off completely (Pro)</h2>
-    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal. Follow the steps: get Shizuku, start it, allow Firewall.</li></ol>
-    <p>Needs Android 13 or newer. After a restart, open Shizuku and tap Start once.</p>
+    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal. Pick how to connect: Pair on this phone, Shizuku or root, and follow the steps.</li></ol>
+    <p>Needs Android 13 or newer. After a restart, connect again: see the Pair on this phone recipes below, or open Shizuku and tap Start.</p>
+    <h2>Pair on this phone, Android 12 or newer</h2>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Type the pairing code, Connected.</li><li>Open Wireless debugging, tap Pair device with pairing code, and type the six digits into the box in Firewall's notification.</li></ol>
+    <p>No second app is needed. After a restart, turn Wireless debugging on again.</p>
+    <h2>Connect on this phone, Android 10 and 11</h2>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch, and pick Connect on this phone.</li><li>Turn Developer options and USB debugging on, plug the phone into a computer and run adb tcpip 5555.</li><li>When Android asks to allow USB debugging, tick Always allow from this computer and tap Allow.</li></ol>
+    <p>The row reads Ready once it is connected. Run adb tcpip 5555 again after each restart.</p>
     <h2>Send lookups through Tor (Pro)</h2>
     <ol><li>Install Orbot, open its Settings, General and turn on Power User Mode and Start Orbot on Boot.</li><li>Tap Connect in Orbot and wait for Connected. In Orbot 17.9 it first asks to set alarms and to run in the background: allow both.</li><li>In Firewall, turn on Encrypted lookups, then Settings, DNS, DNS rules, Send encrypted lookups through Tor.</li></ol>
     <p>The Pro tour, on the Pro and Insider page in Settings, checks every step for you.</p>
