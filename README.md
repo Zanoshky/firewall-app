@@ -8,7 +8,8 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_readme%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11"><b>Google Play</b></a> ·
-  <a href="https://firewall.zanoski.com"><b>firewall.zanoski.com</b></a> ·
+  <a href="https://zanoshky.github.io/firewall-app/privacy.html"><b>Privacy</b></a> ·
+  <a href="https://zanoshky.github.io/firewall-app/terms.html"><b>Terms</b></a> ·
   <a href="https://zanoshky.github.io/firewall-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/firewall-app/issues/new/choose"><b>Report a bug</b></a>
 </p>

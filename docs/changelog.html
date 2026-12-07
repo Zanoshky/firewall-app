@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What is new · Firewall user guide</title>
+<meta name="description" content="What changed in every released version of Firewall, newest first.">
+<meta name="theme-color" content="#0c1116">
+<meta property="og:title" content="What is new · Firewall user guide">
+<meta property="og:description" content="What changed in every released version of Firewall, newest first.">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="34" height="34"><span>Firewall</span></a>
+    <nav aria-label="Guide pages"><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="cookbook.html">Cookbook</a><a href="runbook.html">Runbook</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a></nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <p class="kicker">What is new</p>
+    <h1>What's new</h1>
+    <p class="sub">What changed in every released version of Firewall, newest first. The latest is 1.134.</p>
+    <div class="doc">
+<ol class="timeline">
+  <li class="latest">
+    <h2>1.134 <span class="chip">Latest</span><span class="meta">build 134</span></h2>
+    <ul><li>Pair on this phone: Firewall can now pair wireless debugging by itself, a third way beside Shizuku and root. It works on Android 12 and newer. On Android 10 and 11, run adb tcpip 5555 from a computer.</li><li>The pairing notification no longer freezes the app after about 3 minutes on Android 14 and up.</li><li>The Developer options key opens the right Settings page on Xiaomi.</li><li>On Android 10 and 11, Firewall connects within seconds after you allow USB debugging.</li></ul>
+  </li>
+  <li>
+    <h2>1.130 <span class="meta">build 130</span></h2>
+    <ul><li>A Firewall controls widget with keys for Protection, Watch only and the Kill switch, and a Stopped today widget that lists the apps stopped most.</li><li>Two new Quick Settings tiles, Watch only and Kill switch.</li><li>The protection notification has Turn off, Watch only, Resume blocking and Open buttons, and hides host names on the lock screen.</li><li>Watch only and the Kill switch are part of Pro.</li><li>Chosen options show a blue border instead of a tick.</li><li>Restore purchase now says what Google Play answered.</li></ul>
+  </li>
+  <li>
+    <h2>1.127 <span class="meta">build 127</span></h2>
+    <ul><li>Insider buttons that cannot open Google Play say why under the tap. Where Google Play does not work, Firewall says purchases are not possible.</li><li>Fixed a rare crash at start on some Android 16 phones.</li><li>Tracker list cards use icon keys, and the download key shows the Pro lock.</li><li>Rules and Apps no longer leave a blank band at 200% text.</li></ul>
+  </li>
+  <li>
+    <h2>1.123 <span class="meta">build 123</span></h2>
+    <ul><li>Removing a tracker list clears its names at once.</li><li>Lists that share names count once against the memory limit.</li><li>The built in tracker list is HaGeZi Light on one card: remove it, add it back, and refresh it for free.</li><li>Pro can view and search the names in any list.</li><li>Even spacing on every screen.</li></ul>
+  </li>
+  <li>
+    <h2>1.119 <span class="meta">build 119</span></h2>
+    <ul><li>Daily tracker list refresh has four choices: Off, Wi-Fi only, Wi-Fi and mobile data, or Any network.</li><li>Fixed a crash on phones that refuse Firewall's ongoing notification, and a rare crash in some languages.</li></ul>
+  </li>
+  <li>
+    <h2>1.118 <span class="meta">build 118</span></h2>
+    <ul><li>Tracker lists now refresh every day, and you can choose Wi-Fi only or Wi-Fi and mobile data.</li></ul>
+  </li>
+  <li>
+    <h2>1.117 <span class="meta">build 117</span></h2>
+    <ul><li>Opens faster.</li><li>Fixed lookup replies with large records and some address reading mistakes.</li><li>The block lists page no longer stalls.</li><li>Screens change more smoothly.</li></ul>
+  </li>
+  <li>
+    <h2>1.116 <span class="meta">build 116</span></h2>
+    <ul><li>App details open smoothly on slower phones: app icons load in the background.</li></ul>
+  </li>
+  <li>
+    <h2>1.115 <span class="meta">build 115</span></h2>
+    <ul><li>With root, No VPN mode can filter lookups too: turn on Filter lookups and every app's lookups go through the tracker lists and your domain rules, without a VPN.</li><li>Activity names the app behind each lookup, so per app rules apply.</li><li>If Firewall stops, the phone's lookups go back to normal within seconds.</li></ul>
+  </li>
+  <li>
+    <h2>1.108 <span class="meta">build 108</span></h2>
+    <ul><li>Settings is the gear at the top right, and Rules (Tracker lists and Your domain rules) has its own place in the bar.</li><li>The on and off switch is on Home only.</li><li>Setup walks you through Shizuku or root for No VPN mode, and offers Tor when Orbot is on the phone.</li><li>No VPN mode works with root as well as Shizuku. The first screens show both ways to block: with a VPN for free, or with no VPN through Insider.</li><li>Settings is shorter: related rows share one page, and Pro and Insider sit together.</li></ul>
+  </li>
+  <li>
+    <h2>1.105 <span class="meta">build 105</span></h2>
+    <ul><li>Text sizes are simpler and easier to read.</li></ul>
+  </li>
+  <li>
+    <h2>1.104 <span class="meta">build 104</span></h2>
+    <ul><li>Smaller, easier to read titles at the top of every page.</li></ul>
+  </li>
+  <li>
+    <h2>1.103 <span class="meta">build 103</span></h2>
+    <ul><li>Self check: every mark sits on a round circle in its own colour.</li></ul>
+  </li>
+  <li>
+    <h2>1.102 <span class="meta">build 102</span></h2>
+    <ul><li>Settings is tidier: About and Widgets and tiles have pages of their own, and Privacy, Help and About sit at the end.</li></ul>
+  </li>
+  <li>
+    <h2>1.101 <span class="meta">build 101</span></h2>
+    <ul><li>Kill switch: when another VPN app takes the VPN slot, your Blocked apps stay cut off and Firewall tells you.</li><li>The widget and Self check no longer take the VPN slot from another VPN app.</li><li>Settings, Language: pick the app's language, or follow the phone.</li></ul>
+  </li>
+  <li>
+    <h2>1.98 <span class="meta">build 98</span></h2>
+    <ul><li>Self check in Settings, under Help: Firewall looks at its own setup and says what could stop it from working. In No VPN mode it says which parts that mode does not use.</li><li>The widget draws a ring of today's stopped lookups and is four cells wide. The Quick Settings tile says its state, and Settings has an Add to Quick Settings row.</li><li>A downloaded tracker list two weeks old or more says it is older than it should be.</li><li>Automation can turn the firewall on again from Tasker.</li></ul>
+  </li>
+  <li>
+    <h2>1.93 <span class="meta">build 93</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.88.</li></ul>
+  </li>
+  <li>
+    <h2>1.92 <span class="meta">build 92</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.88.</li></ul>
+  </li>
+  <li>
+    <h2>1.91 <span class="meta">build 91</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.88.</li></ul>
+  </li>
+  <li>
+    <h2>1.90 <span class="meta">build 90</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.88.</li></ul>
+  </li>
+  <li>
+    <h2>1.89 <span class="meta">build 89</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.88.</li></ul>
+  </li>
+  <li>
+    <h2>1.88 <span class="meta">build 88</span></h2>
+    <ul><li>Add the widget from Settings.</li></ul>
+  </li>
+  <li>
+    <h2>1.87 <span class="meta">build 87</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.86.</li></ul>
+  </li>
+  <li>
+    <h2>1.86 <span class="meta">build 86</span></h2>
+    <ul><li>Fixed: No VPN mode blocks, requests are saved, and Insights can retry.</li></ul>
+  </li>
+  <li>
+    <h2>1.85 <span class="meta">build 85</span></h2>
+    <ul><li>Insider adds Insights.</li></ul>
+  </li>
+  <li>
+    <h2>1.84 <span class="meta">build 84</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.80.</li></ul>
+  </li>
+  <li>
+    <h2>1.83 <span class="meta">build 83</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.80.</li></ul>
+  </li>
+  <li>
+    <h2>1.82 <span class="meta">build 82</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.80.</li></ul>
+  </li>
+  <li>
+    <h2>1.81 <span class="meta">build 81</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.80.</li></ul>
+  </li>
+  <li>
+    <h2>1.80 <span class="meta">build 80</span></h2>
+    <ul><li>Back and title share one row on every page.</li><li>Pro: DNS Inspector, DNS guard, DNS through Tor and the weekly list refresh. Insider: No VPN mode, Open doors and automation.</li></ul>
+  </li>
+  <li>
+    <h2>1.79 <span class="meta">build 79</span></h2>
+    <ul><li>The built in blocklist is now the StevenBlack hosts list with 76,000 names, so a new install is protected from the first minute.</li><li>With Pro, downloaded lists refresh themselves once a week on Wi-Fi, and Tracker lists shows when.</li></ul>
+  </li>
+  <li>
+    <h2>1.78 <span class="meta">build 78</span></h2>
+    <ul><li>Automation, Open doors and No VPN mode now come with Insider, and are no longer part of Pro.</li></ul>
+  </li>
+  <li>
+    <h2>1.77 <span class="meta">build 77</span></h2>
+    <ul><li>Automation and Open doors now come with Insider, the optional monthly plan, and are no longer part of Pro.</li></ul>
+  </li>
+  <li>
+    <h2>1.76 <span class="meta">build 76</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.74.</li></ul>
+  </li>
+  <li>
+    <h2>1.75 <span class="meta">build 75</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.74.</li></ul>
+  </li>
+  <li>
+    <h2>1.74 <span class="meta">build 74</span></h2>
+    <ul><li>New Protection mode page.</li><li>Pro: No VPN mode with Shizuku only, so your VPN slot stays free.</li></ul>
+  </li>
+  <li>
+    <h2>1.73 <span class="meta">build 73</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.72.</li></ul>
+  </li>
+  <li>
+    <h2>1.72 <span class="meta">build 72</span></h2>
+    <ul><li>A blocked domain shows as blocked and can be unblocked, and you can block a domain for one app only.</li><li>Safer payments and the guided start, Activity and Pro features carry on.</li></ul>
+  </li>
+  <li>
+    <h2>1.71 <span class="meta">build 71</span></h2>
+    <ul><li>Safer payments: Pro and Insider purchases are confirmed again if Play is slow, so Pro unlocks without a restart.</li><li>A failed Insider payment can be fixed from Play's own sheet. A smaller app.</li></ul>
+  </li>
+  <li>
+    <h2>1.70 <span class="meta">build 70</span></h2>
+    <ul><li>No longer offered on Android TV.</li><li>Everything else as in 1.69.</li></ul>
+  </li>
+  <li>
+    <h2>1.69 <span class="meta">build 69</span></h2>
+    <ul><li>Spinners show work and a live link is fixed.</li><li>Everything else as in 1.68.</li></ul>
+  </li>
+  <li>
+    <h2>1.68 <span class="meta">build 68</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.67.</li></ul>
+  </li>
+  <li>
+    <h2>1.67 <span class="meta">build 67</span></h2>
+    <ul><li>New: a guided start, plus the Setup guide and Pro tour.</li></ul>
+  </li>
+  <li>
+    <h2>1.66 <span class="meta">build 66</span></h2>
+    <ul><li>New: Setup guide and Pro tour.</li></ul>
+  </li>
+  <li>
+    <h2>1.65 <span class="meta">build 65</span></h2>
+    <ul><li>Pro goes back 90 days with a full day report.</li><li>Everything else as in 1.64.</li></ul>
+  </li>
+  <li>
+    <h2>1.64 <span class="meta">build 64</span></h2>
+    <ul><li>Pro browses any day. Everything else as in 1.63.</li></ul>
+  </li>
+  <li>
+    <h2>1.63 <span class="meta">build 63</span></h2>
+    <ul><li>Activity adds countries. Pro adds a DNS Inspector with pcapng, DNS guard, DNS through Tor, Open doors with Shizuku, and automation.</li><li>Local names stay on your network.</li></ul>
+  </li>
+  <li>
+    <h2>1.62 <span class="meta">build 62</span></h2>
+    <ul><li>New Activity: a privacy score and charts you can touch. Pro browses any day, groups by app, company or domain, with a report and a shareable card.</li><li>Everything else as in 1.61.</li></ul>
+  </li>
+  <li>
+    <h2>1.61 <span class="meta">build 61</span></h2>
+    <ul><li>Encrypted lookups start on Google, and Quad9 is gone in France.</li><li>A refused tile opens the app and more languages use their own fonts.</li></ul>
+  </li>
+  <li>
+    <h2>1.60 <span class="meta">build 60</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.58.</li></ul>
+  </li>
+  <li>
+    <h2>1.59 <span class="meta">build 59</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.58.</li></ul>
+  </li>
+  <li>
+    <h2>1.58 <span class="meta">build 58</span></h2>
+    <ul><li>If Android refuses the Quick Settings tile, it turns back off and opens the app.</li><li>Everything else as in 1.57.</li></ul>
+  </li>
+  <li>
+    <h2>1.57 <span class="meta">build 57</span></h2>
+    <ul><li>Updates install inside the app, and the app starts faster.</li><li>Lists scroll smoothly while they update.</li></ul>
+  </li>
+  <li>
+    <h2>1.56 <span class="meta">build 56</span></h2>
+    <ul><li>Smoother scrolling while lists update.</li><li>Everything else as in 1.55.</li></ul>
+  </li>
+  <li>
+    <h2>1.55 <span class="meta">build 55</span></h2>
+    <ul><li>Fewer crashes, and long DNS answers work again.</li><li>Everything else as in 1.54.</li></ul>
+  </li>
+  <li>
+    <h2>1.54 <span class="meta">build 54</span></h2>
+    <ul><li>Safer: a blocked app can no longer use a name another app just looked up, and Firewall says when it is not filtering.</li><li>Lighter: block lists use a tenth of the memory, and start up and screens do less work.</li><li>Fixes: a safer start after a restart, no crash on an odd app name, more languages in the app's fonts.</li></ul>
+  </li>
+  <li>
+    <h2>1.53 <span class="meta">build 53</span></h2>
+    <ul><li>Text in Polish, Czech, Romanian, Hungarian, Vietnamese, Greek, Ukrainian, Russian and Turkish shows in the app's own fonts.</li><li>Everything else as in 1.52.</li></ul>
+  </li>
+  <li>
+    <h2>1.52 <span class="meta">build 52</span></h2>
+    <ul><li>Insider, the optional monthly plan: new features first, your reports read first and an Insider mark in About.</li><li>Fixes: a safer start after a restart, and no crash on an odd app name.</li></ul>
+  </li>
+  <li>
+    <h2>1.51 <span class="meta">build 51</span></h2>
+    <ul><li>New: an optional monthly support subscription. It unlocks nothing and locks nothing, it only helps keep Firewall going.</li></ul>
+  </li>
+  <li>
+    <h2>1.50 <span class="meta">build 50</span></h2>
+    <ul><li>Fixed a crash when you turn Firewall off from the Quick Settings tile.</li></ul>
+  </li>
+  <li>
+    <h2>1.49 <span class="meta">build 49</span></h2>
+    <ul><li>Big tracker lists no longer crash phones with little memory.</li><li>Everything else as in 1.48.</li></ul>
+  </li>
+  <li>
+    <h2>1.48 <span class="meta">build 48</span></h2>
+    <ul><li>New and free: Screen off cuts apps off a minute after the phone sleeps, with a Stay online list.</li><li>Per app Wi-Fi, mobile data and roaming rules, and data used per app for today, 7 and 30 days.</li><li>Firewall now needs Android 10 or newer.</li></ul>
+  </li>
+  <li>
+    <h2>1.47 <span class="meta">build 47</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.46.</li></ul>
+  </li>
+  <li>
+    <h2>1.46 <span class="meta">build 46</span></h2>
+    <ul><li>No more crash when a phone with a PIN restarts. The firewall still turns back on after you unlock.</li><li>The Apps list no longer closes the app when Android is slow to hand over the installed apps.</li></ul>
+  </li>
+  <li>
+    <h2>1.45 <span class="meta">build 45</span></h2>
+    <ul><li>Draws edge to edge behind the status bar and the buttons, on every phone.</li></ul>
+  </li>
+  <li>
+    <h2>1.44 <span class="meta">build 44</span></h2>
+    <ul><li>After a language change the notification and the app names in Activity switch too.</li><li>Same languages, Forced SafeSearch and layout fixes as 1.43.</li></ul>
+  </li>
+  <li>
+    <h2>1.43 <span class="meta">build 43</span></h2>
+    <ul><li>The 11 languages and Forced SafeSearch, both together in one release.</li><li>The bottom bar keeps no grey box after a switch, and the Tracker lists buttons and Apps filter tabs fit at large text.</li></ul>
+  </li>
+  <li>
+    <h2>1.42 <span class="meta">build 42</span></h2>
+    <ul><li>Firewall speaks 11 languages: English, German, Spanish, French, Hindi, Indonesian, Japanese, Korean, Brazilian Portuguese, Russian and Turkish.</li><li>It follows the phone's language, and Android 13 and newer can pick one just for Firewall.</li><li>The Apps filter tabs fit at large text sizes.</li></ul>
+  </li>
+  <li>
+    <h2>1.41 <span class="meta">build 41</span></h2>
+    <ul><li>Tracker lists: Refresh all and Add a list are no longer cut off at the edge, and the list buttons line up with the card.</li></ul>
+  </li>
+  <li>
+    <h2>1.40 <span class="meta">build 40</span></h2>
+    <ul><li>New and free: Forced SafeSearch, under Settings, Encrypted lookups. Google, Bing and DuckDuckGo show SafeSearch results and YouTube runs in Restricted Mode.</li><li>Only the lookup answer changes. A browser with its own Secure DNS gets past it.</li></ul>
+  </li>
+  <li>
+    <h2>1.39 <span class="meta">build 39</span></h2>
+    <ul><li>Kill switch: a link to a step by step Shizuku setup guide, a note on what to know before you uninstall, and apps still cut off are shown when Shizuku is not running.</li><li>If Firewall stops while Private DNS is moved aside, it puts your provider back at the next start.</li></ul>
+  </li>
+  <li>
+    <h2>1.38 <span class="meta">build 38</span></h2>
+    <ul><li>The Kill switch (Pro) and the data cap fix from 1.37, in a cleaner wording.</li><li>A new icon: a glass shield lit in blue.</li></ul>
+  </li>
+  <li>
+    <h2>1.37 <span class="meta">build 37</span></h2>
+    <ul><li>New in Pro: the Kill switch. Apps set to Blocked cannot reach the internet at all, and a block stops open connections at once. Needs Android 13 or newer and the free app Shizuku.</li><li>Daily data caps stop an app right on the limit.</li></ul>
+  </li>
+  <li>
+    <h2>1.36 <span class="meta">build 36</span></h2>
+    <ul><li>Thank you for being early: everyone who installed Firewall before 1 November 2026 gets Pro free, for good.</li></ul>
+  </li>
+  <li>
+    <h2>1.35 <span class="meta">build 35</span></h2>
+    <ul><li>Tablets and wide screens use the room better, and Domains shows two columns.</li><li>A message now shows right under what you tapped, like a tracker list that could not download.</li><li>Small tidy ups.</li></ul>
+  </li>
+  <li>
+    <h2>1.34 <span class="meta">build 34</span></h2>
+    <ul><li>Settings is tidier, and a page you open fills the screen with Back.</li><li>On a tablet, Home, Activity and Settings use two columns.</li><li>Works on Android TV and Google TV.</li></ul>
+  </li>
+  <li>
+    <h2>1.33 <span class="meta">build 33</span></h2>
+    <ul><li>Works on Android TV and Google TV, with the remote.</li></ul>
+  </li>
+  <li>
+    <h2>1.32 <span class="meta">build 32</span></h2>
+    <ul><li>Wording fixes: the Support the developer card and the Activity chart legend.</li></ul>
+  </li>
+  <li>
+    <h2>1.31 <span class="meta">build 31</span></h2>
+    <ul><li>Settings is the fourth button in the bottom bar, and Back from any tab goes to Home first.</li><li>Bigger, clearer Settings rows with an About card. The app writes in Inter.</li><li>Big text no longer cuts labels or app names, and tablets get one centred Settings column.</li></ul>
+  </li>
+  <li>
+    <h2>1.30 <span class="meta">build 30</span></h2>
+    <ul><li>Home, Apps and Activity sit in a bar at the bottom.</li><li>A mode change applies at once without a gap, and IPv6 lookups no longer slip past the firewall.</li><li>Apps opens faster and uses less memory, and big text, tablets and Android 7 work better.</li><li>A clearer Pro page and a warning when Block connections without VPN would cut the phone off.</li></ul>
+  </li>
+  <li>
+    <h2>1.29 <span class="meta">build 29</span></h2>
+    <ul><li>A fresh look: a live panel with the last 24 hours, tabs at the top and a menu under the three dots.</li><li>Settings opens small pages, one topic each.</li></ul>
+  </li>
+  <li>
+    <h2>1.28 <span class="meta">build 28</span></h2>
+    <ul><li>Activity is easier to read, with each part on its own card.</li><li>Privacy also promises no crash reports and no error reports.</li></ul>
+  </li>
+  <li>
+    <h2>1.27 <span class="meta">build 27</span></h2>
+    <ul><li>New look: Light, Dark or Black, picked in Settings.</li><li>A Privacy section lists every permission and why, and Help links to the guide and the bug form.</li><li>A sliding Not filtered, Filtered, Blocked switch, a safer widget and two unused permissions removed.</li></ul>
+  </li>
+  <li>
+    <h2>1.26 <span class="meta">build 26</span></h2>
+    <ul><li>Watch only (Pro): nothing is stopped, and Activity shows what your rules would have stopped.</li><li>New store screenshots.</li></ul>
+  </li>
+  <li>
+    <h2>1.25 <span class="meta">build 25</span></h2>
+    <ul><li>New Home with one tap protection: Everyday, Strict or Lockdown, each with Undo.</li><li>A short welcome explains the VPN before Android asks.</li><li>Three tabs plus More, where every setting now lives. One chip per app, with the modes in its sheet.</li><li>Bypass is now called Not filtered.</li></ul>
+  </li>
+  <li>
+    <h2>1.24 <span class="meta">build 24</span></h2>
+    <ul><li>Easier to start: on a new install every app starts Filtered.</li><li>A blocked app that goes online shows a notice with Allow, and the activity log can allow it too.</li><li>A short guide on the Apps tab, a Change all button with undo, a lighter app list and clearer counts.</li><li>Settings: choose what new apps start as. Fixed the time on the card and screens piling up from notifications.</li></ul>
+  </li>
+  <li>
+    <h2>1.23 <span class="meta">build 23</span></h2>
+    <ul><li>New in Pro: alerts for a new app online or a new tracker company, a daily mobile data cap per app, wildcard rules like ads.*, your own DNS over HTTPS address, and 30 or 90 days of history.</li><li>Fixed: Quad9 lookups are really encrypted, and the firewall comes back on after an update.</li></ul>
+  </li>
+  <li>
+    <h2>1.22 <span class="meta">build 22</span></h2>
+    <ul><li>Firewall Pro arrives: one payment of 2.49, no subscription.</li><li>Pro adds Cloudflare, Quad9 and AdGuard for DNS over HTTPS, community tracker lists, your own lists, unlimited domain rules, charts, the weekly summary and CSV export.</li><li>App modes, the built in list, Google DNS and 3 domain rules stay free. Earlier users keep Pro for free.</li></ul>
+  </li>
+  <li>
+    <h2>1.21 <span class="meta">build 21</span></h2>
+    <ul><li>A fresh look: each app shows Bypass, Filtered or Blocked in one bar.</li><li>New charts: the last 7 days, busiest hours, the apps that look up the most and why lookups were stopped.</li><li>Tracker lists can be refreshed, extended by https link and show their memory cost.</li><li>Works at large text sizes and shows two columns on tablets.</li></ul>
+  </li>
+  <li>
+    <h2>1.20 <span class="meta">build 20</span></h2>
+    <ul><li>Lists added by link must start with https://.</li><li>Restoring a backup from an older version keeps the lists you added.</li><li>Clearer warning for large lists and a Spanish date fix.</li></ul>
+  </li>
+  <li>
+    <h2>1.19 <span class="meta">build 19</span></h2>
+    <ul><li>Lists: refresh one or all, add your own by link, and see what they cost in memory.</li><li>Up to date list sizes, HaGeZi Pro and OISD Big added, and AdGuard as a fourth DNS over HTTPS choice.</li></ul>
+  </li>
+  <li>
+    <h2>1.18 <span class="meta">build 18</span></h2>
+    <ul><li>Back to the familiar look.</li></ul>
+  </li>
+  <li>
+    <h2>1.17 <span class="meta">build 17</span></h2>
+    <ul><li>A new look in true black, with green for what is live and red only for what was stopped.</li><li>Bigger text and buttons, and the activity log beside every tab on tablets and in landscape.</li></ul>
+  </li>
+  <li>
+    <h2>1.16 <span class="meta">build 16</span></h2>
+    <ul><li>Fixed a crash on some phones right after a restart, before the first unlock.</li><li>The app now draws behind the status and navigation bars on every Android version.</li></ul>
+  </li>
+  <li>
+    <h2>1.15 <span class="meta">build 15</span></h2>
+    <ul><li>Tap an app on the Apps tab to see its last week: lookups, how many were stopped and which tracker companies it contacted.</li><li>A weekly notification sums up what was stopped. Turn it off in Settings.</li><li>New home screen widget with protection status, today's count and a switch.</li></ul>
+  </li>
+  <li>
+    <h2>1.14 <span class="meta">build 14</span></h2>
+    <ul><li>Private DNS no longer switches filtering off. With one permission granted over adb, the firewall moves Private DNS to Automatic while it runs, then restores your setting.</li><li>Without the permission, the notice on the Activity tab shows the fix.</li></ul>
+  </li>
+  <li>
+    <h2>1.13 <span class="meta">build 13</span></h2>
+    <ul><li>Russian and Spanish, on every screen, dialog and notification.</li><li>Counts agree with their nouns and numbers follow the language. On Android 13 and newer you can set a language for Firewall alone.</li><li>The firewall itself behaves as before.</li></ul>
+  </li>
+  <li>
+    <h2>1.12 <span class="meta">build 12</span></h2>
+    <ul><li>A new icon: a shield with one channel through it, as a proper adaptive icon with a themed version for Android 13 and newer.</li><li>Nothing else changed.</li></ul>
+  </li>
+  <li>
+    <h2>1.11 <span class="meta">build 11</span></h2>
+    <ul><li>Blocking a domain now blocks it for every app, including apps you allowed.</li><li>Every app is Bypass, Filtered or Blocked, and a change applies at once.</li><li>New Domains tab for your own block and allow lists.</li><li>Logs and stats are one Activity screen with an hourly chart and the most blocked names.</li><li>The passcode can be letters and symbols.</li></ul>
+  </li>
+  <li>
+    <h2>1.10 <span class="meta">build 10</span></h2>
+    <ul><li>Maintenance and fixes. The release notes are the same as 1.9.</li></ul>
+  </li>
+  <li>
+    <h2>1.9 <span class="meta">build 9</span></h2>
+    <ul><li>Fixed: blocking or allowing an app is no longer lost when you leave the Apps tab right after a toggle.</li><li>Fixed: reopening the app no longer restarts the tunnel.</li><li>Fixed: all five community blocklists are listed, and per app traffic shows every app.</li><li>Fixed: the HaGeZi Light blocklist downloads again.</li></ul>
+  </li>
+  <li>
+    <h2>1.8 <span class="meta">build 8</span></h2>
+    <ul><li>Critical fix: rule changes apply at once, without switching the firewall off and on.</li><li>The firewall recovers by itself if Android kills the service in the background.</li><li>New: App Lock with a PIN, backup and restore. The Quick Settings tile respects the lock.</li><li>Fixed: rotating the screen no longer re-locks the app, and restored settings no longer revert.</li></ul>
+  </li>
+  <li>
+    <h2>1.6 <span class="meta">build 6</span></h2>
+    <ul><li>Major battery fix: the firewall no longer keeps the CPU awake or rebuilds the tunnel on every network change.</li><li>Blocking fixes: rule changes always apply, Wi-Fi rules are detected correctly, and apps can no longer slip through a shared app identity.</li><li>Logs show which app made each connection and the packet size, filter by Blocked, Allowed or Trackers, and export to CSV.</li><li>A fresh dark design.</li></ul>
+  </li>
+  <li>
+    <h2>1.5 <span class="meta">build 5</span></h2>
+    <ul><li>Firewall starts by itself when the phone restarts, even before you unlock it, and after an app update.</li><li>New Quick Settings tile to switch the firewall on or off from the notification shade.</li><li>More reliable on Android 10 and newer. Performance improvements and bug fixes.</li></ul>
+  </li>
+</ol>
+</div>
+
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Guide text and images are shared under CC BY 4.0. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
+    <nav aria-label="Footer"><a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11">Google Play</a><a href="https://github.com/Zanoshky/firewall-app/issues">Issues</a><a href="changelog.html">What is new</a><a href="whitepaper.html">How it is built</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+  </div>
+</footer>
+</body>
+</html>

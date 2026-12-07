@@ -74,3 +74,42 @@ footer nav a { display: inline-flex; align-items: center; min-height: 48px; padd
 .page dd { margin: 4px 0 0; }
 .kicker { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--primary-2); margin-bottom: 10px; font-weight: 600; }
 code { font-size: .92em; background: var(--muted); padding: 1px 6px; border-radius: 4px; color: var(--text); }
+
+/* Legal, whitepaper and changelog pages */
+.doc { margin-top: 28px; max-width: 52rem; }
+.doc h2 { margin-top: 40px; margin-bottom: 12px; font-size: clamp(1.35rem, 2.6vw, 1.8rem); }
+.doc h3 { margin-top: 24px; margin-bottom: 8px; }
+.doc h4 { margin: 0 0 4px; font-size: 1.05rem; }
+.doc p, .doc li { color: var(--soft); }
+.doc p + p { margin-top: 12px; }
+.doc .meta { color: var(--soft); font-size: .95rem; }
+.doc .intro { margin: 8px 0 16px; }
+.doc ul { padding-left: 1.2em; }
+.doc li { margin: 6px 0; }
+.doc .plate, .doc .perm { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 16px 0; }
+.doc .plate ul { margin: 0; }
+.doc .perm { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; margin: 8px 0; }
+.doc .perm b { color: var(--text); }
+.doc .perm.off { opacity: .85; }
+.doc ul.rows, .doc ul.ticks, .doc ul.stats, .doc ul.pledge { list-style: none; padding: 0; }
+.doc ul.rows li, .doc ul.ticks li { display: flex; gap: 14px; margin: 14px 0; }
+.doc .tile { flex: none; width: 40px; height: 40px; border-radius: 10px; background: var(--muted); color: var(--primary-2); display: inline-flex; align-items: center; justify-content: center; }
+.doc .tile svg { width: 22px; height: 22px; }
+.doc ul.pledge { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.doc ul.pledge li { margin: 0; padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); color: var(--text); }
+.doc ul.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.doc ul.stats .plate { margin: 0; }
+.doc .n { display: block; font: 600 1.8rem/1.2 var(--display); color: var(--primary-2); }
+.doc nav.toc { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.doc nav.toc a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; border: 1px solid var(--border); border-radius: 8px; color: var(--soft); text-decoration: none; }
+.doc .tbl { overflow-x: auto; }
+.doc table { border-collapse: collapse; width: 100%; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); color: var(--soft); }
+.doc th { color: var(--text); }
+.doc .sr { position: absolute; left: -9999px; }
+.doc .timeline { list-style: none; padding: 0; margin: 0; }
+.doc .timeline > li { border-left: 2px solid var(--border); padding: 0 0 8px 20px; margin: 0 0 20px; }
+.doc .timeline h2 { margin: 0 0 8px; font-size: 1.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.doc .chip { font: 600 .8rem/1 var(--sans); padding: 6px 10px; border-radius: 999px; background: var(--primary); color: var(--on-primary); }
+.doc .timeline .meta { font: 400 .9rem/1 var(--sans); }
+@media (max-width: 640px) { .doc table, .doc thead, .doc tbody, .doc tr, .doc th, .doc td { display: block; } .doc thead { position: absolute; left: -9999px; } .doc td[data-label]::before { content: attr(data-label) ": "; color: var(--text); } }

@@ -4,9 +4,13 @@ import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).parent / 'docs'
 PLAY = 'https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11'
-SITE = 'https://firewall.zanoski.com'
 REPO = 'https://github.com/Zanoshky/firewall-app'
 PAGES = [('index.html', 'Home'), ('guide.html', 'Guide'), ('cookbook.html', 'Cookbook'), ('runbook.html', 'Runbook'), ('faq.html', 'Questions'), ('report.html', 'Report a bug')]
+
+EXTRA = [('privacy.html', 'Privacy policy', 'The Firewall privacy policy: Firewall collects nothing, and every permission is explained.'),
+         ('terms.html', 'Terms and conditions', 'The Firewall license, the Pro purchase, and what a firewall can and cannot promise.'),
+         ('whitepaper.html', 'How Firewall is built and tested', 'Why Firewall is built the way it is, how it was tested and where its limits are.'),
+         ('changelog.html', 'What is new', 'What changed in every released version of Firewall, newest first.')]
 
 def shell(file, title, desc, body):
     nav = ''.join(f'<a href="{f}"{" aria-current=\"page\"" if f == file else ""}>{n}</a>' for f, n in PAGES)
@@ -39,7 +43,7 @@ def shell(file, title, desc, body):
 <footer>
   <div class="wrap">
     <span>Guide text and images are shared under CC BY 4.0. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
-    <nav aria-label="Footer"><a href="{PLAY}">Google Play</a><a href="{SITE}">firewall.zanoski.com</a><a href="{REPO}/issues">Issues</a><a href="{SITE}/privacy">Privacy</a><a href="{SITE}/terms">Terms</a></nav>
+    <nav aria-label="Footer"><a href="{PLAY}">Google Play</a><a href="{REPO}/issues">Issues</a><a href="changelog.html">What is new</a><a href="whitepaper.html">How it is built</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>
 </body>
@@ -181,6 +185,8 @@ INDEX = f'''    <p class="kicker">User guide</p>
     <div class="cta">
       <a class="btn main" href="guide.html">Read the guide</a>
       <a class="btn" href="report.html">Report a bug or ask for a feature</a>
+      <a class="btn" href="privacy.html">Privacy policy</a>
+      <a class="btn" href="terms.html">Terms</a>
     </div>'''
 
 GUIDE = '''    <p class="kicker">Guide</p>
@@ -328,7 +334,7 @@ FAQ = '''    <p class="kicker">Questions</p>
     <h2>What is Insider?</h2>
     <p>An optional subscription, 0.99 USD or EUR a month, for those who want to help more. It pays for bug fixes and fresh tracker lists. Insiders get Automation, Open doors and No VPN mode, new features before everyone else (each one opens to every user on a set date), their bug reports and ideas read first, and an Insider mark in About with their date. Automation and Open doors used to be part of Pro and moved to Insider in 1.77, and No VPN mode followed in 1.78; apart from those three, nothing free or in Pro moves behind it. Find it in Settings, on the Pro and Insider page. Cancel any time in Google Play.</p>
     <h2>Does Firewall send my data anywhere?</h2>
-    <p>No. There is no account, no analytics and no server of ours. Lookups you allow go to the DNS provider you chose, as they would without the app. See the <a href="https://firewall.zanoski.com/privacy">privacy policy</a>.</p>
+    <p>No. There is no account, no analytics and no server of ours. Lookups you allow go to the DNS provider you chose, as they would without the app. See the <a href="privacy.html">privacy policy</a>.</p>
     </article>'''
 
 COOKBOOK = '''    <p class="kicker">Cookbook</p>
@@ -457,13 +463,16 @@ REPORT = f'''    <p class="kicker">Report</p>
     </article>'''
 
 bad = 0
-for (file, title), desc, body in zip(PAGES,
+PARTS = pathlib.Path(__file__).parent / 'parts'
+ALL = list(zip(PAGES,
         ['The user guide for Firewall, the no root firewall for Android with tracker blocking and DNS over HTTPS.',
          'How to use Firewall: app modes, domain rules, tracker lists, encrypted lookups, activity, alerts, data caps and settings.',
          'Short Firewall recipes: stop trackers, keep an app off mobile data, safe search, quiet nights, data caps and more.',
          'When something in Firewall goes wrong: a broken app, the VPN turning off, an empty Activity, the Kill switch, Pro and the subscription.',
          'Answers to common questions about Firewall.', 'How to report a Firewall bug or ask for a feature.'],
-        [INDEX, GUIDE, COOKBOOK, RUNBOOK, FAQ, REPORT]):
+        [INDEX, GUIDE, COOKBOOK, RUNBOOK, FAQ, REPORT]))
+ALL += [((f, t), d, (PARTS / f).read_text().replace('{PLAY}', PLAY)) for f, t, d in EXTRA]
+for (file, title), desc, body in ALL:
     html = shell(file, title, desc, body)
     text = re.sub(r'<[^>]+>', ' ', html)
     for m in re.finditer(r'\s[-–—]\s|–|—', text):

@@ -1,0 +1,110 @@
+    <p class="kicker">Legal</p>
+    <h1>Privacy policy</h1>
+    <p class="sub">Firewall collects nothing: no account, no analytics, no server of ours.</p>
+    <div class="doc">
+<p class="meta">Firewall by Zanoshky. Last updated November 2026.</p>
+
+      <div class="plate">
+        <ul class="promises"><li>No accounts and no sign in.</li><li>No ads and no advertising identifiers.</li><li>No analytics, crash reporting or tracking libraries.</li><li>No cloud suggestions, no voice typing and no AI service.</li><li>No selling or sharing of data, because we do not collect any.</li></ul>
+      </div>
+
+      <h2>What we collect</h2>
+      <p>
+        Nothing. Firewall (“the App”) has no server run by us. We never receive your data,
+        so we cannot sell it, share it or lose it.
+      </p>
+
+      <h2>What stays on your phone</h2>
+      <p>
+        The App runs a local VPN on your phone that sees the names your apps look up, such as
+        example.com, and decides whether to answer them. Your per app modes, your domain rules,
+        the activity log and the counters are kept in the App's own storage on your phone. The
+        log is deleted after 7 days, or after 30 or 90 days if you choose that in Settings. A
+        backup file is only written when you make one, to a place you pick. None of it goes into
+        Android's cloud backup or a phone to phone transfer.
+      </p>
+
+      <h2>Other apps on your phone</h2>
+      <p>
+        From version 1.55, Netglow, our network scanner, can read the App's connection log on
+        your phone, read only and only while the firewall runs: which app looked up which name,
+        the address and port, whether it was stopped, its size, and when. No other app can: the App checks
+        the reader by its package name and the certificate Google Play signed it with. The log
+        never leaves the phone this way. Any app may ask the App to block an app, but the App
+        shows its own dialog first and nothing changes unless you agree. A request can only block,
+        never unblock.
+      </p>
+
+      <h2>Every permission, and why</h2>
+      <p>Firewall asks for these permissions. Here is each one, and why. The same list is in the app, under Settings, Privacy.</p>
+      <div class="plate perms">
+  <div class="perm"><b>Local VPN</b><span>Android asks before Firewall starts it. It is how Firewall checks each lookup, on this phone.</span></div>
+  <div class="perm"><b>Internet</b><span>Downloads the block lists and passes lookups on to your network, or to the encrypted DNS provider you pick.</span></div>
+  <div class="perm"><b>Network state</b><span>Sees when you switch between Wi-Fi and mobile data, so the firewall keeps working.</span></div>
+  <div class="perm"><b>Run in the background</b><span>Keeps the firewall running while you use other apps.</span></div>
+  <div class="perm"><b>Start after a restart</b><span>Turns the firewall back on after the phone restarts.</span></div>
+  <div class="perm"><b>Notifications</b><span>Shows that the firewall is on, and the alerts you turn on.</span></div>
+  <div class="perm"><b>Ignore battery saving</b><span>Stops Android from closing the firewall to save battery.</span></div>
+  <div class="perm"><b>See all apps</b><span>Lists your apps so you can choose for each one.</span></div>
+  <div class="perm"><b>Usage access</b><span>Only if you give it: counts each app's data for your daily caps.</span></div>
+  <div class="perm"><b>Secure settings</b><span>Granted once over adb, or by Shizuku when you turn on the Kill switch: moves Private DNS aside while the firewall runs.</span></div>
+  <div class="perm"><b>Shizuku</b><span>Only if you pick Shizuku as the way to connect for the Kill switch, and only after you allow it in Shizuku: turns a Blocked app's internet off and back on, nothing else.</span></div>
+  <div class="perm"><b>Google Play billing</b><span>Lets Google Play handle the one time Pro purchase and the optional support subscription.</span></div>
+  <div class="perm off"><b>Location, contacts, camera and microphone: denied by design</b><span>Firewall never asks for them.</span></div>
+</div>
+
+      <h2>What leaves your phone, and where it goes</h2>
+      <p>The App does not route your traffic through any server. These are the only times it talks to the internet:</p>
+      <ul>
+        <li>
+          <strong>Lookups you allow.</strong> To answer a name your app asked for, the App passes
+          the lookup on, as your phone would without it. With DNS over HTTPS on, it goes encrypted
+          to the provider you chose (Google, Cloudflare, Quad9, AdGuard, or an address you typed in).
+          With it off, it goes to your network's own DNS server. That provider sees the name and
+          your IP address, under its own privacy policy. Lookups the App blocks go nowhere.
+        </li>
+        <li>
+          <strong>Tracker lists.</strong> When you download or refresh a list, the App fetches it
+          from the address shown next to it. That site sees an ordinary download request.
+        </li>
+        <li>
+          <strong>Firewall Pro and Insider.</strong> The App asks Google Play whether Pro
+          is owned and whether the optional subscription is active, and Google Play handles a purchase
+          if you make one (see How payments work).
+        </li>
+      </ul>
+      <p>
+        Usage access, secure settings and Shizuku stay off until you give them. Usage access is only used for
+        a daily data cap you set: it reads how much mobile data each app used today, on your phone,
+        to know when a cap is reached. Shizuku runs Android&#39;s own commands on your phone to switch a
+        Blocked app&#39;s internet off and on; Firewall sends nothing through it to anyone. Nothing either one
+        reads leaves the phone.
+      </p>
+
+      <h2>How payments work</h2>
+      <p>
+        If you buy Firewall Pro or subscribe to Insider, Google Play handles the payment
+        under Google's privacy policy. The App only asks Google Play whether Pro is owned and whether
+        the subscription is active. We never see your payment details. You cancel the subscription in
+        Google Play.
+      </p>
+
+      <h2>This website</h2>
+      <p>
+        This site is a few plain pages. It sets no cookies, runs no analytics and loads nothing from
+        other sites: the fonts and images are served from here. The look you pick at the bottom of
+        the home page is kept in your browser's local storage and never sent anywhere. The site is hosted on Cloudflare, which keeps short server logs to run and protect the service.
+      </p>
+
+      <h2>Children</h2>
+      <p>The App is not directed at children and collects no data from anyone.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version is posted on this page with a new date.</p>
+
+      <h2>Contact</h2>
+      <p>
+        Marko Zanoški, <a href="mailto:support@zanoski.com">support@zanoski.com</a>
+      </p>
+
+</div>
