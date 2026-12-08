@@ -23,48 +23,48 @@
   <div class="wrap">
     <p class="kicker">Cookbook</p>
     <h1>Short recipes</h1>
-    <p>A few taps each. Every recipe starts from the bar at the bottom: Home, Apps, Activity and Rules. Settings is the gear at the top right.</p>
+    <p>Each recipe takes a few taps. Every recipe starts from the bar at the bottom: Home, Apps, Activity and Rules. Settings is the gear at the top right.</p>
     <article>
     <h2>Stop trackers, keep the app working</h2>
     <ol><li>Open Apps and tap the app.</li><li>Pick Filtered.</li><li>Close the app and open it again.</li></ol>
-    <p>It works as before, and Activity shows each tracker it tried to reach.</p>
+    <p>It works as before. Activity shows each tracker that it tried to reach.</p>
     <h2>Keep an app off mobile data</h2>
     <ol><li>Open Apps and tap the app.</li><li>Under Can connect on, tap Mobile data to block it there.</li></ol>
-    <p>The list then says Wi-Fi only for that app. Roaming counts as mobile data too.</p>
+    <p>The list then says Wi-Fi only for that app. Mobile data includes roaming.</p>
     <h2>Block a site in every app</h2>
     <ol><li>Open Rules, then the Your domain rules tab.</li><li>Add the domain to the block list, like example.com.</li></ol>
-    <p>It covers www.example.com and every other name under it, for every app set to Filtered.</p>
+    <p>The rule covers www.example.com and every other name under it, for every app set to Filtered.</p>
     <h2>Safe search for a child's phone</h2>
-    <ol><li>Open Settings, DNS, Encrypted lookups.</li><li>Turn on Forced SafeSearch.</li><li>In the browser, turn off its own Secure DNS.</li><li>Turn on App Lock in Settings, so nobody changes it.</li></ol>
+    <ol><li>Open Settings, DNS, Encrypted lookups.</li><li>Turn on Forced SafeSearch.</li><li>In the browser, turn off its own Secure DNS.</li><li>Turn on App Lock in Settings, so that nobody changes it.</li></ol>
     <h2>Quiet nights</h2>
-    <ol><li>Open Settings, App defaults, Screen off.</li><li>Turn on Block while the screen is off.</li><li>Under Stay online, add the apps you want to hear from, like your messenger.</li></ol>
-    <p>It starts a minute after the screen goes off, and calls, messages and Google Play services keep working.</p>
+    <ol><li>Open Settings, App defaults, Screen off.</li><li>Turn on Block while the screen is off.</li><li>Under Stay online, add the apps that you want to hear from, like your messenger.</li></ol>
+    <p>It starts a minute after the screen goes off. Calls, messages and Google Play services keep working.</p>
     <h2>A daily mobile data cap (Pro)</h2>
-    <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>Allow Usage access when Firewall asks.</li></ol>
+    <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>When Firewall asks, allow Usage access.</li></ol>
     <h2>Cut an app off completely (Pro)</h2>
-    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal. Pick how to connect: Pair on this phone, Shizuku or root, and follow the steps.</li></ol>
-    <p>Needs Android 13 or newer. After a restart, connect again: see the Pair on this phone recipes below, or open Shizuku and tap Start.</p>
+    <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal.</li><li>Pick how to connect: Pair on this phone, Shizuku or root. Follow the steps.</li></ol>
+    <p>It needs Android 13 or newer. After a restart, connect again. See the Pair on this phone recipes below, or open Shizuku and tap Start.</p>
     <h2>Pair on this phone, Android 12 or newer</h2>
-    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Type the pairing code, Connected.</li><li>Open Wireless debugging, tap Pair device with pairing code, and type the six digits into the box in Firewall's notification.</li></ol>
-    <p>No second app is needed. After a restart, turn Wireless debugging on again.</p>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Type the pairing code, Connected.</li><li>Open Wireless debugging and tap Pair device with pairing code.</li><li>Type the six digits into the box in the notification of Firewall.</li></ol>
+    <p>You do not need a second app. After a restart, turn Wireless debugging on again.</p>
     <h2>Connect on this phone, Android 10 and 11</h2>
-    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch, and pick Connect on this phone.</li><li>Turn Developer options and USB debugging on, plug the phone into a computer and run adb tcpip 5555.</li><li>When Android asks to allow USB debugging, tick Always allow from this computer and tap Allow.</li></ol>
-    <p>The row reads Ready once it is connected. Run adb tcpip 5555 again after each restart.</p>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch, and pick Connect on this phone.</li><li>Turn Developer options and USB debugging on.</li><li>Plug the phone into a computer and run adb tcpip 5555.</li><li>When Android asks to allow USB debugging, tick Always allow from this computer and tap Allow.</li></ol>
+    <p>The row reads Ready when the phone connects. Run adb tcpip 5555 again after each restart.</p>
     <h2>Send lookups through Tor (Pro)</h2>
-    <ol><li>Install Orbot, open its Settings, General and turn on Power User Mode and Start Orbot on Boot.</li><li>Tap Connect in Orbot and wait for Connected. In Orbot 17.9 it first asks to set alarms and to run in the background: allow both.</li><li>In Firewall, turn on Encrypted lookups, then Settings, DNS, DNS rules, Send encrypted lookups through Tor.</li></ol>
+    <ol><li>Install Orbot. Open its Settings, General and turn on Power User Mode and Start Orbot on Boot.</li><li>Tap Connect in Orbot and wait for Connected.</li><li>In Orbot 17.9, Connect first asks to set alarms and to run in the background. Allow both.</li><li>In Firewall, turn on Encrypted lookups. Then open Settings, DNS, DNS rules, Send encrypted lookups through Tor.</li></ol>
     <p>The Pro tour, on the Pro and Insider page in Settings, checks every step for you.</p>
     <h2>Your rules on a new phone</h2>
     <ol><li>On the old phone, Settings, History and backup, Backup and restore, save a backup.</li><li>Copy the file to the new phone.</li><li>On the new phone, Settings, History and backup, Backup and restore, Restore from file.</li></ol>
     <p>Your passcode and your activity are never in the backup.</p>
     <h2>Support Firewall monthly</h2>
     <ol><li>Open Settings, then Pro and Insider.</li><li>Tap Insider.</li><li>Google Play shows the price and how to cancel. Confirm there.</li></ol>
-    <p>Optional. Insiders get Automation, Open doors and No VPN mode, new features first and their requests read first. Tap the row again to manage or cancel it.</p>
+    <p>This is optional. Insiders get Automation, Open doors and No VPN mode, new features first, and their requests read first. To manage or cancel it, tap the row again.</p>
     </article>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <span>Guide text and images are shared under CC BY 4.0. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
+    <span>CC BY 4.0 covers the guide text and images. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
     <nav aria-label="Footer"><a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11">Google Play</a><a href="https://github.com/Zanoshky/firewall-app/issues">Issues</a><a href="changelog.html">What is new</a><a href="whitepaper.html">How it is built</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>

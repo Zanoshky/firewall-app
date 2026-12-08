@@ -23,59 +23,59 @@
   <div class="wrap">
     <p class="kicker">Runbook</p>
     <h1>When something goes wrong</h1>
-    <p>What you see, why it happens, and the taps that fix it. More answers are in the <a href="faq.html">questions</a>.</p>
+    <p>This page shows what you see, why it happens, and the taps that fix it. More answers are in the <a href="faq.html">questions</a>.</p>
     <article>
     <h2>An app or a site stopped working</h2>
-    <p>Something it needs was stopped: the app itself, a tracker list, or one of your rules.</p>
-    <ol><li>Open Activity and find its lookups marked as stopped.</li><li>Tap one and pick Always allow, or Allow for a blocked app.</li><li>Still broken? Set the app to Not filtered on the Apps tab, then close and reopen it.</li></ol>
+    <p>Firewall stopped something that the app needs: the app itself, a tracker list, or one of your rules.</p>
+    <ol><li>Open Activity and find its lookups marked as stopped.</li><li>Tap one and pick Always allow, or Allow for a blocked app.</li><li>If it is still broken, set the app to Not filtered on the Apps tab. Then close the app and open it again.</li></ol>
     <h2>Firewall turned itself off</h2>
     <p>Android allows one VPN at a time, so another VPN app stops Firewall. Some phones also stop apps in the background to save battery.</p>
     <ol><li>Switch it back on from Home or the Quick Settings tile.</li><li>Android settings, Apps, Firewall, Battery: pick Unrestricted.</li><li>Network and internet, VPN, Firewall: turn on Always on VPN.</li></ol>
     <h2>Nothing shows in Activity, or Home says Not filtering</h2>
-    <p>With Private DNS set to a provider, Android sends lookups straight there and Firewall never sees them.</p>
+    <p>If you set Private DNS to a provider, Android sends lookups straight there. Firewall never sees them.</p>
     <ol><li>Tap the Private DNS warning on Home.</li><li>Let Firewall switch it to Automatic while it runs, or set it yourself under Network and internet.</li></ol>
     <h2>A blocked app still gets online</h2>
-    <p>It was already connected, or it connects straight to an address without a lookup.</p>
+    <p>The app was already connected, or it connects straight to an address without a lookup.</p>
     <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch (Android 13 or newer, connected on this phone or with Shizuku).</li></ol>
     <h2>The Kill switch stopped after a restart</h2>
-    <p>The connection has to be made again after every restart; Firewall reminds you. If you use Shizuku, open Shizuku and tap Start. If you paired on this phone (Android 12 or newer), turn Wireless debugging back on. On Android 10 and 11, run adb tcpip 5555 from a computer again.</p>
+    <p>You must make the connection again after every restart. Firewall reminds you. If you use Shizuku, open Shizuku and tap Start. If you paired on this phone (Android 12 or newer), turn Wireless debugging back on. On Android 10 and 11, run adb tcpip 5555 from a computer again.</p>
     <ol><li>Open Settings, How Firewall blocks, Kill switch and look at the row for how you connect.</li><li>Turn on what it asks for until it reads Ready.</li></ol>
     <p>Until then, Blocked works the normal way.</p>
-    <h2>Pairing: the code is rejected</h2>
-    <p>The six digit code only works while the Pair device with pairing code box is open on the phone, and it changes each time that box opens.</p>
-    <ol><li>Open Wireless debugging, tap Pair device with pairing code, and leave that box open.</li><li>Pull down Firewall's notification, tap the box and type the six digits shown now.</li><li>Still rejected? Close the box, open it again for a fresh code and type that one.</li></ol>
-    <p>The phone has to be on Wi-Fi. Any Wi-Fi works, with or without internet.</p>
-    <h2>Pairing: a step is stuck after a restart</h2>
+    <h2>Firewall rejects the pairing code</h2>
+    <p>The six digit code works only while you keep the Pair device with pairing code box open on the phone. The code changes each time that the box opens.</p>
+    <ol><li>Open Wireless debugging, tap Pair device with pairing code, and leave that box open.</li><li>Pull down the notification of Firewall, tap the box and type the six digits that show now.</li><li>If the code is still rejected, close the box and open it again for a fresh code. Type that code.</li></ol>
+    <p>The phone must be on Wi-Fi. Any Wi-Fi works, with or without internet.</p>
+    <h2>A pairing step is stuck after a restart</h2>
     <p>Wireless debugging switches off when the phone restarts, so the steps go back to waiting.</p>
-    <ol><li>Open Settings, How Firewall blocks, Kill switch and tap Pair on this phone.</li><li>Turn Developer options and Wireless debugging back on, and join Wi-Fi.</li><li>Pair again if the pairing step asks for a code. The last step ticks when it is connected.</li></ol>
+    <ol><li>Open Settings, How Firewall blocks, Kill switch and tap Pair on this phone.</li><li>Turn Developer options and Wireless debugging back on, and join Wi-Fi.</li><li>If the pairing step asks for a code, pair again. The last step ticks when the phone connects.</li></ol>
     <h2>Android 10 or 11 asks to allow USB debugging</h2>
-    <p>That is the last step on Android 10 and 11. Android asks once for Firewall.</p>
-    <ol><li>Tick Always allow from this computer, then tap Allow.</li><li>If no question appears, run adb tcpip 5555 from a computer again. It has to be run once after each restart.</li></ol>
+    <p>This is the last step on Android 10 and 11. Android asks once for Firewall.</p>
+    <ol><li>Tick Always allow from this computer, then tap Allow.</li><li>If no question appears, run adb tcpip 5555 from a computer again. Run it once after each restart.</li></ol>
     <p>Firewall connects within seconds after you allow it, and the row reads Ready.</p>
     <h2>The Tor row says Orbot is not running</h2>
-    <p>Orbot stops when the phone restarts, unless Start Orbot on Boot is on. While Refuse lookups if Tor is down is on, no name is answered until it is back.</p>
-    <ol><li>Open Orbot and tap Connect, then wait for Connected.</li><li>In Orbot, Settings, General: turn on Power User Mode and Start Orbot on Boot.</li><li>In Orbot 17.9, tapping Connect first asks to set alarms and to run in the background: allow both.</li><li>If Firewall stops when Orbot connects, Power User Mode is off: Orbot is using the VPN slot.</li></ol>
+    <p>Orbot stops when the phone restarts, unless Start Orbot on Boot is on. While Refuse lookups if Tor is down is on, Firewall answers no name until Orbot is back.</p>
+    <ol><li>Open Orbot and tap Connect, then wait for Connected.</li><li>In Orbot, Settings, General: turn on Power User Mode and Start Orbot on Boot.</li><li>In Orbot 17.9, Connect first asks to set alarms and to run in the background. Allow both.</li><li>If Firewall stops when Orbot connects, Power User Mode is off. Orbot is using the VPN slot.</li></ol>
     <h2>Data used or a cap shows nothing</h2>
-    <p>Firewall reads Android's own data counts, which need Usage access.</p>
-    <ol><li>Open the app's page and tap Allow usage access.</li><li>Turn Firewall on in Android's list.</li></ol>
+    <p>Firewall reads the own data counts of Android. They need Usage access.</p>
+    <ol><li>Open the page of the app and tap Allow usage access.</li><li>Turn Firewall on in the list of Android.</li></ol>
     <h2>A tracker list will not download</h2>
-    <p>The list's server is slow or gone, or the phone is short on memory for very big lists.</p>
-    <ol><li>Open Rules, on the Tracker lists tab, and tap Refresh on that list.</li><li>Still failing? Remove one of the biggest lists; the page shows the memory each takes.</li></ol>
+    <p>The server of the list is slow or gone, or the phone has too little memory for very big lists.</p>
+    <ol><li>Open Rules, on the Tracker lists tab, and tap Refresh on that list.</li><li>If it still fails, remove one of the biggest lists. The page shows the memory that each list takes.</li></ol>
     <h2>Forgot the App Lock passcode</h2>
-    <p>The passcode is kept only on the phone, and nobody, us included, can read it.</p>
+    <p>The phone keeps the passcode only on the phone. Nobody, we included, can read it.</p>
     <ol><li>Android settings, Apps, Firewall, Storage, Clear storage.</li><li>Open Firewall and restore your last backup.</li></ol>
     <h2>Pro is missing on a new phone</h2>
     <ol><li>Sign in to Google Play with the account that bought it.</li><li>Open Firewall. Pro comes back on its own.</li></ol>
     <h2>The subscription will not start</h2>
-    <p>Insider runs through the Google Play app. A copy not installed from Google Play, an old Play Store, or no account on the phone cannot reach it.</p>
-    <ol><li>Open the Play Store once and check you are signed in.</li><li>Update Firewall and the Play Store.</li><li>Try the row again in Settings, on the Pro and Insider page.</li></ol>
-    <p>To cancel: tap the same row, or Play Store, your profile, Payments and subscriptions.</p>
+    <p>Insider runs through the Google Play app. Some phones cannot reach it: a copy not installed from Google Play, an old Play Store, or no account on the phone.</p>
+    <ol><li>Open the Play Store once and make sure that you signed in.</li><li>Update Firewall and the Play Store.</li><li>Try the row again in Settings, on the Pro and Insider page.</li></ol>
+    <p>To cancel, tap the same row. You can also use Play Store, your profile, Payments and subscriptions.</p>
     </article>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <span>Guide text and images are shared under CC BY 4.0. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
+    <span>CC BY 4.0 covers the guide text and images. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
     <nav aria-label="Footer"><a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11">Google Play</a><a href="https://github.com/Zanoshky/firewall-app/issues">Issues</a><a href="changelog.html">What is new</a><a href="whitepaper.html">How it is built</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>
