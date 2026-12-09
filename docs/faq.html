@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Questions · Firewall user guide</title>
-<meta name="description" content="Answers to common questions about Firewall.">
+<meta name="description" content="Answers to frequent questions about Firewall.">
 <meta name="theme-color" content="#0c1116">
 <meta property="og:title" content="Questions · Firewall user guide">
-<meta property="og:description" content="Answers to common questions about Firewall.">
+<meta property="og:description" content="Answers to frequent questions about Firewall.">
 <link rel="icon" href="img/icon-192.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -25,40 +25,41 @@
     <h1>Questions and fixes</h1>
     <article>
     <h2>An app or a site stopped working</h2>
-    <p>Open Activity and look for its lookups marked as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. Otherwise, pick always allow for that name, or set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, undo it with an allow rule in Rules, on the Your domain rules tab.</p>
+    <p>Open Activity and find its lookups that show as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. If the app is not blocked, pick always allow for that name. You can also set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, add an allow rule in Rules, on the Your domain rules tab.</p>
     <h2>I blocked an app, but it still works</h2>
-    <p>Close the app and open it again. An app that was already running can keep what it opened earlier. A firewall that works on names cannot stop an app that connects straight to an address without a name lookup. With Pro, the Kill switch stops those apps too (Android 13 or newer, connected on this phone or with Shizuku).</p>
+    <p>Close the app and open it again. An app that runs already can keep the connections that it opened before. A firewall that works on names cannot stop an app that connects directly to an address without a name lookup. With Pro, the Kill switch also stops these apps. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</p>
     <h2>It says Private DNS is in the way</h2>
-    <p>If you set Private DNS to a provider, Android sends every lookup straight there. The firewall never sees them. Tap the warning. Firewall can switch Private DNS to Automatic while it runs, and put your setting back when you turn it off. You can also set it to Automatic or Off yourself under Network and internet. Turn on DNS over HTTPS in Firewall to keep lookups encrypted.</p>
+    <p>If you set Private DNS to a provider, Android sends each lookup directly to that provider. Then the firewall does not see the lookups. Tap the warning. Firewall can set Private DNS to Automatic while it runs. When you turn Firewall off, it puts your setting back.</p>
+    <p>You can also set it to Automatic or Off yourself, under Network and internet. Turn on DNS over HTTPS in Firewall to keep lookups encrypted.</p>
     <h2>The firewall turned itself off</h2>
-    <p>Android allows one VPN at a time. If you start another VPN app, Firewall stops. Switch it back on when you are done. If Android stopped it, a Firewall stopped notice says so. Tap the notice to turn the firewall back on.</p>
+    <p>Android allows one VPN at a time. If you start another VPN app, Firewall stops. After you stop the other app, switch Firewall on again. If Android stopped Firewall, a Firewall stopped notice tells you. Tap the notice to turn the firewall on again.</p>
     <h2>Home says Not filtering</h2>
     <p>You set Private DNS to a provider, so lookups go past the firewall. Tap the warning. Let Firewall move Private DNS aside while it runs.</p>
     <h2>I am uninstalling Firewall</h2>
     <p>Turn the firewall off first, so that it puts your Private DNS setting back. If you uninstall it while it runs, set Private DNS back yourself under Network and internet.</p>
     <h2>Another app asked me to block an app</h2>
-    <p>Apps like Netglow can ask Firewall to block an app. Firewall asks you in its own dialog. A request can never unblock anything. If you say no, nothing changes.</p>
+    <p>Apps such as Netglow can ask Firewall to block an app. Firewall asks you in its own dialog. A request cannot unblock an app. If you say no, nothing changes.</p>
     <h2>Do I still need Shizuku?</h2>
-    <p>No. Shizuku is now one of three ways to connect. On Android 12 and newer, Firewall can pair wireless debugging by itself, with no second app. On Android 10 and 11, it connects after you run adb tcpip 5555 from a computer.</p>
-    <p>Root works too, where the phone has it. Pick one under Settings, How Firewall blocks, Kill switch. The Kill switch needs Android 13 or newer and Pro. No VPN mode (Insider) uses the same connection.</p>
+    <p>No. Shizuku is now one of three ways to connect. On Android 12 and newer, Firewall can pair wireless debugging itself, with no second app. On Android 10 and 11, it connects after you run adb tcpip 5555 from a computer.</p>
+    <p>Root also works, if the phone has root. Pick one way under Settings, How Firewall blocks, Kill switch. The Kill switch needs Android 13 or newer and Pro. No VPN mode (Insider) uses the same connection.</p>
     <h2>Does it drain the battery?</h2>
-    <p>Very little. Only the names that your phone looks up pass through the app. Your traffic itself never passes through it.</p>
+    <p>Very little. Only the names that your phone looks up go through the app. Your traffic does not go through it.</p>
     <h2>The data cap shows no data used</h2>
-    <p>Firewall needs Usage access to read the data counts of Android. Open the page of the app and tap the cap row. Follow the button to Usage access. Then turn Firewall on in that list. Caps count mobile data only.</p>
+    <p>Firewall needs Usage access to read the data counts of Android. Open the page of the app and tap the cap row. Follow the button to Usage access. Then turn Firewall on in that list. Caps count only mobile data.</p>
     <h2>I bought Pro on another phone</h2>
-    <p>Sign in to Google Play with the same account and open Firewall. Pro comes back on its own.</p>
+    <p>Sign in to Google Play with the same account and open Firewall. Pro comes back automatically.</p>
 
     <h2>What is Insider?</h2>
-    <p>Insider is an optional subscription, 0.99 USD or EUR a month, for those who want to help more. It pays for bug fixes and fresh tracker lists. Insiders get Automation, Open doors and No VPN mode. They get new features before everyone else (each one opens to every user on a set date). We read their bug reports and ideas first. They get an Insider mark in About with their date.</p>
-    <p>Automation and Open doors used to be part of Pro and moved to Insider in 1.77. No VPN mode followed in 1.78. Apart from those three, nothing free or in Pro moves behind it. Find it in Settings, on the Pro and Insider page. Cancel any time in Google Play.</p>
+    <p>Insider is an optional subscription, 0.99 USD or EUR a month, for users who want to help more. It pays for bug fixes and new tracker lists. Insiders get Automation, Open doors and No VPN mode. They get new features before all other users. Each new feature opens to all users on a set date. We read their bug reports and ideas first.</p>
+    <p>Insiders get an Insider mark in About with their date. Automation and Open doors were part of Pro and moved to Insider in 1.77. No VPN mode moved in 1.78. Apart from those three, no free or Pro feature moves to Insider. Find it in Settings, on the Pro and Insider page. You can cancel at any time in Google Play.</p>
     <h2>Does Firewall send my data anywhere?</h2>
-    <p>No. There is no account, no analytics and no server of ours. Lookups that you allow go to the DNS provider that you chose, as they do without the app. See the <a href="privacy.html">privacy policy</a>.</p>
+    <p>No. There is no account, no analytics and no server of ours. Lookups that you allow go to the DNS provider that you chose, as they do without the app. Read the <a href="privacy.html">privacy policy</a>.</p>
     </article>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <span>CC BY 4.0 covers the guide text and images. The Firewall app itself is proprietary. Made by Marko Zanoski.</span>
+    <span>CC BY 4.0 covers the guide text and images. The Firewall app is proprietary. Marko Zanoski made it.</span>
     <nav aria-label="Footer"><a href="https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11">Google Play</a><a href="https://github.com/Zanoshky/firewall-app/issues">Issues</a><a href="changelog.html">What is new</a><a href="whitepaper.html">How it is built</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </div>
 </footer>
