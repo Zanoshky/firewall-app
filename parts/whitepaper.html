@@ -64,11 +64,25 @@
             1.76 came before the mutation testing of 27 November on 1.115. The review of 11 November on 1.55 came earlier too.
           </p>
           <ul class="stats">
-            <li class="plate"><b class="n">583</b><p>unit tests. All passed on 9 December. On 27 November there were 490.</p></li>
+            <li class="plate"><b class="n">661</b><p>unit tests. All passed on 11 December. On 9 December there were 583.</p></li>
             <li class="plate"><b class="n">1.1 s</b><p>to load 655,125 tracker names. Before, it took 6.3 s.</p></li>
             <li class="plate"><b class="n">109 MB</b><p>app memory on Apps with 244 apps. Before, it was 163 MB.</p></li>
             <li class="plate"><b class="n">7:1</b><p>text contrast or more, in every look</p></li>
           </ul>
+
+          <h3 class="part">11 December 2026: a full code review, in 1.139</h3>
+          <p class="intro">
+            A full code review on 11 December 2026 found faults. We fixed them in 1.139.
+          </p>
+          <div class="plate"><ul class="rows one">
+            <li><div><h4>Three serious faults</h4><p>We first reproduced each of the three serious faults on version 1.138, on a rooted Android 17 emulator. Then we tested again on 1.139.</p></div></li>
+            <li><div><h4>Background start</h4><p>On 1.138, the filter of the phone went from 63 lines to 0 within 2 seconds and stayed at 0. On 1.139, all lines stayed for the whole 18 second watch.</p></div></li>
+            <li><div><h4>Name filter port</h4><p>On 1.138, a second app could open the same port and received a lookup meant for Firewall. On 1.139, the second app gets Address already in use. If Firewall is stopped and another app takes the port, the watchdog removes the redirect within 10 seconds (6 seconds in the test), so lookups go the normal way again.</p></div></li>
+            <li><div><h4>Blocked app lookups</h4><p>On 1.138, 1 of 3 quick lookups from a Blocked app went out. On 1.139, 0 of 3 went out. Each one was refused before it reached the filter.</p></div></li>
+            <li><div><h4>Lock screen</h4><p>With a PIN set, Turn off on the notification of a locked phone left Firewall on until the PIN was typed. We tested this on Android 10, 14 and 17.</p></div></li>
+            <li><div><h4>Pair on this phone</h4><p>The new check of the debugging port passed on Android 14 and 17.</p></div></li>
+            <li><div><h4>The tests</h4><p>The unit test suite had 661 tests on 11 December 2026. All passed. We walked the signed release on Android 17: a fresh install, and an update from 1.138 with the VPN on. The service came back after the update, the Blocked app stayed Blocked and nothing crashed.</p></div></li>
+          </ul></div>
 
           <h3 class="part">9 December 2026: leaks on Android 17, in 1.138</h3>
           <p class="intro">

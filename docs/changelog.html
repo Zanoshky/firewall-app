@@ -23,11 +23,15 @@
   <div class="wrap">
     <p class="kicker">What is new</p>
     <h1>What's new</h1>
-    <p class="sub">This page lists the changes in every released version of Firewall, newest first. The latest version is 1.138.</p>
+    <p class="sub">This page lists the changes in every released version of Firewall, newest first. The latest version is 1.139.</p>
     <div class="doc">
 <ol class="timeline">
   <li class="latest">
-    <h2>1.138 <span class="chip">Latest</span><span class="meta">build 138</span></h2>
+    <h2>1.139 <span class="chip">Latest</span><span class="meta">build 139</span></h2>
+    <ul><li>No VPN mode with root: blocks stay in place when Firewall starts in the background, for example after a widget update, a tile or a restart of the phone. Before, such a start could lift every block until you opened the app.</li><li>No VPN mode with root and Filter lookups on: no other app can take the place of the name filter of Firewall. Before, another app on the phone could listen on the same local port and receive the lookups of the phone.</li><li>No VPN mode with root and Filter lookups on: an app set to Blocked can no longer look up names through the name filter of Firewall. The phone refuses the request before the filter sees it. Activity shows it as DNS, App blocked.</li><li>Android 10 and 11: Turn off and Watch only on the notification now ask for the unlock first when the phone is locked. On Android 12 and newer, Android already asked.</li><li>Pair on this phone: Firewall now checks that the port it found is the real debugging service of Android before it trusts it.</li><li>The name filter keeps answering when many slow TCP lookups arrive at once.</li><li>Root mode asks for root far less often: one request for each 30 second check, not one for each read.</li><li>A rule listing that fails is no longer read as no rules left.</li></ul>
+  </li>
+  <li>
+    <h2>1.138 <span class="meta">build 138</span></h2>
     <ul><li>Blocked apps can no longer get through by using other public DNS servers. Firewall now claims about 55 resolver addresses for IPv4 and for IPv6. The ad code of an app that runs in its own sandbox follows the mode of the app.</li><li>The Allow and Block keys on the new app notification and the restore after a restart are more reliable.</li><li>Settings choices open in a drawer, so pages are shorter.</li><li>App defaults moved to Protection, the passcode opens in a drawer and Insights shows app icons.</li><li>More apps lists all our apps.</li></ul>
   </li>
   <li>
