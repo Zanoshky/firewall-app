@@ -31,7 +31,20 @@
       <figure><img src="img/screen-domains.webp" alt="Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules." width="560" height="1152" loading="lazy"><figcaption>Your domain rules</figcaption></figure>
       <figure><img src="img/screen-trackers.webp" alt="Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use." width="560" height="1152" loading="lazy"><figcaption>Tracker lists</figcaption></figure>
     </div>
-    <h2>New in 1.141</h2>
+    <h2>New in 1.142</h2>
+    <ul>
+      <li>Lookups no longer go out in plain text to public DNS servers when the DNS of your network is slow. Firewall uses public servers only when the network offers none, and never for local names.</li>
+      <li>In VPN mode, system apps that you gave no rule, and protected apps, are no longer blocked. Strict and Lockdown no longer block protected apps such as Play services and the download manager.</li>
+      <li>Wi-Fi calling and VoLTE parts of Qualcomm, Samsung and MediaTek phones are protected.</li>
+      <li>The tile and the widget show On only while the firewall really runs. If Android stops it in VPN mode, Firewall starts it again by itself.</li>
+      <li>A backup now keeps the New apps choice and the daily data caps.</li>
+      <li>After the phone wakes from deep sleep, lookups are fast again at once.</li>
+      <li>When you unblock a domain, it works at once.</li>
+      <li>A lookup from an app that Firewall cannot name follows your New apps choice.</li>
+      <li>Self check and the Apps legend say when a work profile or another user is not covered in VPN mode.</li>
+      <li>Pairing on Android 17: Android hides the debugging switches from apps, so Firewall no longer trusts that reading.</li>
+    </ul>
+    <h2>Before that, in 1.141</h2>
     <ul>
       <li>Animations rest when idle, so Firewall uses less battery and stays smooth on slower devices.</li>
       <li>Settings has one More apps row that opens the list on its own page.</li>

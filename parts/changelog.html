@@ -1,10 +1,14 @@
     <p class="kicker">What is new</p>
     <h1>What's new</h1>
-    <p class="sub">This page lists the changes in every released version of Firewall, newest first. The latest version is 1.141.</p>
+    <p class="sub">This page lists the changes in every released version of Firewall, newest first. The latest version is 1.142.</p>
     <div class="doc">
 <ol class="timeline">
   <li class="latest">
-    <h2>1.141 <span class="chip">Latest</span><span class="meta">build 141</span></h2>
+    <h2>1.142 <span class="chip">Latest</span><span class="meta">build 142</span></h2>
+    <ul><li>Lookups no longer go out in plain text to public DNS servers when the DNS of your network is slow. Firewall uses public servers only when the network offers none, and never for local names.</li><li>In VPN mode, system apps that you gave no rule, and protected apps, are no longer blocked. Strict and Lockdown no longer block protected apps such as Play services and the download manager.</li><li>Wi-Fi calling and VoLTE parts of Qualcomm, Samsung and MediaTek phones are protected.</li><li>The tile and the widget show On only while the firewall really runs. If Android stops it in VPN mode, Firewall starts it again by itself.</li><li>A backup now keeps the New apps choice and the daily data caps.</li><li>After the phone wakes from deep sleep, lookups are fast again at once.</li><li>When you unblock a domain, it works at once.</li><li>A lookup from an app that Firewall cannot name follows your New apps choice.</li><li>Self check and the Apps legend say when a work profile or another user is not covered in VPN mode.</li><li>Pairing on Android 17: Android hides the debugging switches from apps, so Firewall no longer trusts that reading.</li></ul>
+  </li>
+  <li>
+    <h2>1.141 <span class="meta">build 141</span></h2>
     <ul><li>Animations rest when idle, so Firewall uses less battery and stays smooth on slower devices.</li><li>Settings has one More apps row that opens the list on its own page.</li></ul>
   </li>
   <li>

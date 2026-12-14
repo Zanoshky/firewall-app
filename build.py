@@ -63,7 +63,20 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use.", "Tracker lists")}
     </div>
-    <h2>New in 1.141</h2>
+    <h2>New in 1.142</h2>
+    <ul>
+      <li>Lookups no longer go out in plain text to public DNS servers when the DNS of your network is slow. Firewall uses public servers only when the network offers none, and never for local names.</li>
+      <li>In VPN mode, system apps that you gave no rule, and protected apps, are no longer blocked. Strict and Lockdown no longer block protected apps such as Play services and the download manager.</li>
+      <li>Wi-Fi calling and VoLTE parts of Qualcomm, Samsung and MediaTek phones are protected.</li>
+      <li>The tile and the widget show On only while the firewall really runs. If Android stops it in VPN mode, Firewall starts it again by itself.</li>
+      <li>A backup now keeps the New apps choice and the daily data caps.</li>
+      <li>After the phone wakes from deep sleep, lookups are fast again at once.</li>
+      <li>When you unblock a domain, it works at once.</li>
+      <li>A lookup from an app that Firewall cannot name follows your New apps choice.</li>
+      <li>Self check and the Apps legend say when a work profile or another user is not covered in VPN mode.</li>
+      <li>Pairing on Android 17: Android hides the debugging switches from apps, so Firewall no longer trusts that reading.</li>
+    </ul>
+    <h2>Before that, in 1.141</h2>
     <ul>
       <li>Animations rest when idle, so Firewall uses less battery and stays smooth on slower devices.</li>
       <li>Settings has one More apps row that opens the list on its own page.</li>
@@ -409,6 +422,10 @@ GUIDE = '''    <p class="kicker">Guide</p>
 FAQ = '''    <p class="kicker">Questions</p>
     <h1>Questions and fixes</h1>
     <article>
+    <h2>Does Firewall cover my work profile?</h2>
+    <p>In VPN mode, Firewall does not cover a work profile or another user on the phone. Self check and the Apps legend tell you when one exists.</p>
+    <h2>Does Firewall block Wi-Fi calling?</h2>
+    <p>No. Firewall protects the Wi-Fi calling and VoLTE parts of Qualcomm, Samsung and MediaTek phones, so calls keep working.</p>
     <h2>An app or a site stopped working</h2>
     <p>Open Activity and find its lookups that show as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. If the app is not blocked, pick always allow for that name. You can also set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, add an allow rule in Rules, on the Your domain rules tab.</p>
     <h2>I blocked an app, but it still works</h2>
@@ -489,6 +506,9 @@ RUNBOOK = '''    <p class="kicker">Runbook</p>
     <h1>When something goes wrong</h1>
     <p>This page shows the problem that you see, its cause, and the taps that fix it. You can find more answers in the <a href="faq.html">questions</a>.</p>
     <article>
+    <h2>A work profile or another user is not covered</h2>
+    <p>In VPN mode, Android does not send the lookups of a work profile or another user through Firewall.</p>
+    <ol><li>Open Self check or the Apps legend. It says when a profile or user is not covered.</li><li>Set the rules in the profile or user that you want to filter.</li></ol>
     <h2>An app or a site stopped working</h2>
     <p>Firewall stopped something that the app needs: the app itself, a tracker list, or one of your rules.</p>
     <ol><li>Open Activity and find its lookups marked as stopped.</li><li>Tap one and pick Always allow, or Allow for a blocked app.</li><li>If the app still does not work, set it to Not filtered on the Apps tab.</li><li>Close the app and open it again.</li></ol>
