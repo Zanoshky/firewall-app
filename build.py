@@ -63,7 +63,12 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use.", "Tracker lists")}
     </div>
-    <h2>New in 1.140</h2>
+    <h2>New in 1.141</h2>
+    <ul>
+      <li>Animations rest when idle, so Firewall uses less battery and stays smooth on slower devices.</li>
+      <li>Settings has one More apps row that opens the list on its own page.</li>
+    </ul>
+    <h2>Before that, in 1.140</h2>
     <ul>
       <li>Insider Lifetime: one payment of 49.99 on Google Play for Insider and Pro. It is not a subscription.</li>
     </ul>
