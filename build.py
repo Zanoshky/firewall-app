@@ -63,7 +63,12 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use.", "Tracker lists")}
     </div>
-    <h2>New in 1.143</h2>
+    <h2>New in 1.144</h2>
+    <ul>
+      <li>Nothing shows through the buttons at the bottom of the screen any more.</li>
+      <li>Icons and marks stay readable in dark mode on every phone.</li>
+    </ul>
+    <h2>Before that, in 1.143</h2>
     <ul>
       <li>Background checks, like the weekly summary, finish faster on slow phones.</li>
     </ul>
