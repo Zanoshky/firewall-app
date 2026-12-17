@@ -31,7 +31,15 @@
       <figure><img src="img/screen-domains.webp" alt="Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules." width="560" height="1152" loading="lazy"><figcaption>Your domain rules</figcaption></figure>
       <figure><img src="img/screen-trackers.webp" alt="Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use." width="560" height="1152" loading="lazy"><figcaption>Tracker lists</figcaption></figure>
     </div>
-    <h2>New in 1.144</h2>
+    <h2>New in 1.146</h2>
+    <ul>
+      <li>New: Encrypted only, free and off by default. Find it in Settings, Protection, DNS, Encrypted lookups. If your DNS provider does not answer, lookups stop. They never go out unencrypted.</li>
+      <li>Your own address (Pro) now also takes a Private DNS hostname, like one from NextDNS, Control D or AdGuard DNS. Firewall turns it into the DNS over HTTPS address of that provider and tests it with a real lookup before it saves it.</li>
+      <li>The Activity screen no longer freezes on slow phones with a long log.</li>
+      <li>The DNS provider row shows your new choice at once.</li>
+      <li>In No VPN mode with root, Filter lookups now ends when you leave No VPN mode. Before, with the Kill switch on, the name filter of root kept answering lookups in Normal mode, so the VPN and the DNS Inspector did not see them.</li>
+    </ul>
+    <h2>Before that, in 1.144</h2>
     <ul>
       <li>Nothing shows through the buttons at the bottom of the screen any more.</li>
       <li>Icons and marks stay readable in dark mode on every phone.</li>

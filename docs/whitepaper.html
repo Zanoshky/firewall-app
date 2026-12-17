@@ -93,6 +93,17 @@
             <li class="plate"><b class="n">7:1</b><p>text contrast or more, in every look</p></li>
           </ul>
 
+          <h3 class="part">17 December 2026: Encrypted only, in 1.146</h3>
+          <p class="intro">
+            We checked Encrypted only on 17 December 2026.
+          </p>
+          <div class="plate"><ul class="rows one">
+            <li><div><h4>Provider blocked</h4><p>On an Android 17 emulator, we blocked the DNS provider. With Encrypted only on, Firewall refused the lookups and sent nothing in plain text. Home and the Encrypted lookups page showed it.</p></div></li>
+            <li><div><h4>Provider back</h4><p>After the provider answered again, lookups worked within the 30 second rest.</p></div></li>
+            <li><div><h4>No network</h4><p>With no network at all, the provider warning did not show.</p></div></li>
+            <li><div><h4>Private DNS hostname</h4><p>On a Xiaomi 11T Pro with Android 14, we saved a Control D Private DNS hostname through Your own address. Firewall tested it with a real lookup first.</p></div></li>
+          </ul></div>
+
           <h3 class="part">11 December 2026: a full code review, in 1.139</h3>
           <p class="intro">
             A full code review on 11 December 2026 found faults. We fixed them in 1.139.

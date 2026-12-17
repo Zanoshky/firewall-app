@@ -32,6 +32,9 @@
     <p>Open Activity and find its lookups that show as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. If the app is not blocked, pick always allow for that name. You can also set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, add an allow rule in Rules, on the Your domain rules tab.</p>
     <h2>I blocked an app, but it still works</h2>
     <p>Close the app and open it again. An app that runs already can keep the connections that it opened before. A firewall that works on names cannot stop an app that connects directly to an address without a name lookup. With Pro, the Kill switch also stops these apps. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</p>
+    <h2>It says lookups are stopped</h2>
+    <p>Home says Lookups are stopped. Your DNS provider does not answer. You turned on Encrypted only, so Firewall refuses lookups instead of sending them in plain text. The notification says the same.</p>
+    <ol><li>Wait a moment. It ends on its own when the provider answers again.</li><li>Check that the provider works, on its site or on another network.</li><li>Tap Fix on Home and pick another provider.</li><li>Or turn Encrypted only off under Settings, Protection, DNS, Encrypted lookups. Firewall then uses the plain DNS of the network when the provider fails.</li></ol>
     <h2>It says Private DNS is in the way</h2>
     <p>If you set Private DNS to a provider, Android sends each lookup directly to that provider. Then the firewall does not see the lookups. Tap the warning. Firewall can set Private DNS to Automatic while it runs. When you turn Firewall off, it puts your setting back.</p>
     <p>You can also set it to Automatic or Off yourself, under Network and internet. Turn on DNS over HTTPS in Firewall to keep lookups encrypted.</p>

@@ -65,6 +65,16 @@
     <h2>Encrypted lookups (DNS over HTTPS)</h2>
     <p>Find them in Settings, Protection, DNS, Encrypted lookups. With plain DNS, your network sees each site that you open. DNS over HTTPS encrypts the lookups. Google is free.</p>
     <p>With Pro, you can pick Cloudflare, Quad9 or AdGuard. You can also type the address of any provider. Firewall tries a real lookup before it saves the address. If Firewall cannot reach the provider, it uses the resolver of the network. You always get an answer.</p>
+    <p>Your own address also takes a Private DNS hostname, like abc123.dns.nextdns.io from NextDNS, a Control D hostname like p2.freedns.controld.com, or an AdGuard DNS hostname. Firewall turns it into the DNS over HTTPS address of that provider. It tests the address with a real lookup before it saves it.</p>
+    <p>Encrypted only is free and off by default. It is a row under Encrypted lookups. Tap the ? button on the page to read what it does.</p>
+    <ul>
+      <li>Without it, Firewall uses the plain DNS of the network when the provider fails 3 times in a row. It rests 30 seconds, then tries the provider again.</li>
+      <li>With it, Firewall refuses the lookups instead. They never go out unencrypted.</li>
+      <li>Names that only the local network knows still use the network.</li>
+      <li>While the provider does not answer, Home says Lookups are stopped, and the notification says the same. The page says Stopped, with the name of the provider. The Fix link on Home opens Encrypted lookups.</li>
+      <li>It ends on its own when the provider answers again.</li>
+      <li>With no network at all, like airplane mode, the warning does not show. The provider is not at fault.</li>
+    </ul>
     <h2>Forced SafeSearch</h2>
     <p>Find it in Settings, Protection, DNS, Encrypted lookups. Google, Bing and DuckDuckGo always show their SafeSearch results. YouTube runs in Restricted Mode. This applies in every app that the firewall filters.</p>
     <p>If a browser has its own Secure DNS on, it asks its own server and goes around this. Also turn Secure DNS off in the browser. This feature is free.</p>

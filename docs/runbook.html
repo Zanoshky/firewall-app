@@ -37,6 +37,9 @@
     <h2>Nothing shows in Activity, or Home says Not filtering</h2>
     <p>If you set Private DNS to a provider, Android sends lookups directly to that provider. Firewall does not see them.</p>
     <ol><li>Tap the Private DNS warning on Home.</li><li>Let Firewall set it to Automatic while it runs. You can also set it yourself under Network and internet.</li></ol>
+    <h2>Lookups are stopped</h2>
+    <p>Encrypted only is on and your DNS provider does not answer. Firewall refuses lookups so that none go out in plain text.</p>
+    <ol><li>Wait a moment. It ends on its own when the provider answers again.</li><li>Check that the provider works, on its site or on another network.</li><li>Tap Fix on Home to open Encrypted lookups and pick another provider.</li><li>Or turn Encrypted only off. Firewall then uses the plain DNS of the network when the provider fails.</li></ol>
     <h2>A blocked app still gets online</h2>
     <p>The app had a connection already, or it connects directly to an address without a lookup.</p>
     <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</li></ol>

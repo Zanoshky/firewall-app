@@ -63,7 +63,15 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use.", "Tracker lists")}
     </div>
-    <h2>New in 1.144</h2>
+    <h2>New in 1.146</h2>
+    <ul>
+      <li>New: Encrypted only, free and off by default. Find it in Settings, Protection, DNS, Encrypted lookups. If your DNS provider does not answer, lookups stop. They never go out unencrypted.</li>
+      <li>Your own address (Pro) now also takes a Private DNS hostname, like one from NextDNS, Control D or AdGuard DNS. Firewall turns it into the DNS over HTTPS address of that provider and tests it with a real lookup before it saves it.</li>
+      <li>The Activity screen no longer freezes on slow phones with a long log.</li>
+      <li>The DNS provider row shows your new choice at once.</li>
+      <li>In No VPN mode with root, Filter lookups now ends when you leave No VPN mode. Before, with the Kill switch on, the name filter of root kept answering lookups in Normal mode, so the VPN and the DNS Inspector did not see them.</li>
+    </ul>
+    <h2>Before that, in 1.144</h2>
     <ul>
       <li>Nothing shows through the buttons at the bottom of the screen any more.</li>
       <li>Icons and marks stay readable in dark mode on every phone.</li>
@@ -282,6 +290,16 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <h2>Encrypted lookups (DNS over HTTPS)</h2>
     <p>Find them in Settings, Protection, DNS, Encrypted lookups. With plain DNS, your network sees each site that you open. DNS over HTTPS encrypts the lookups. Google is free.</p>
     <p>With Pro, you can pick Cloudflare, Quad9 or AdGuard. You can also type the address of any provider. Firewall tries a real lookup before it saves the address. If Firewall cannot reach the provider, it uses the resolver of the network. You always get an answer.</p>
+    <p>Your own address also takes a Private DNS hostname, like abc123.dns.nextdns.io from NextDNS, a Control D hostname like p2.freedns.controld.com, or an AdGuard DNS hostname. Firewall turns it into the DNS over HTTPS address of that provider. It tests the address with a real lookup before it saves it.</p>
+    <p>Encrypted only is free and off by default. It is a row under Encrypted lookups. Tap the ? button on the page to read what it does.</p>
+    <ul>
+      <li>Without it, Firewall uses the plain DNS of the network when the provider fails 3 times in a row. It rests 30 seconds, then tries the provider again.</li>
+      <li>With it, Firewall refuses the lookups instead. They never go out unencrypted.</li>
+      <li>Names that only the local network knows still use the network.</li>
+      <li>While the provider does not answer, Home says Lookups are stopped, and the notification says the same. The page says Stopped, with the name of the provider. The Fix link on Home opens Encrypted lookups.</li>
+      <li>It ends on its own when the provider answers again.</li>
+      <li>With no network at all, like airplane mode, the warning does not show. The provider is not at fault.</li>
+    </ul>
     <h2>Forced SafeSearch</h2>
     <p>Find it in Settings, Protection, DNS, Encrypted lookups. Google, Bing and DuckDuckGo always show their SafeSearch results. YouTube runs in Restricted Mode. This applies in every app that the firewall filters.</p>
     <p>If a browser has its own Secure DNS on, it asks its own server and goes around this. Also turn Secure DNS off in the browser. This feature is free.</p>
@@ -439,6 +457,9 @@ FAQ = '''    <p class="kicker">Questions</p>
     <p>Open Activity and find its lookups that show as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. If the app is not blocked, pick always allow for that name. You can also set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, add an allow rule in Rules, on the Your domain rules tab.</p>
     <h2>I blocked an app, but it still works</h2>
     <p>Close the app and open it again. An app that runs already can keep the connections that it opened before. A firewall that works on names cannot stop an app that connects directly to an address without a name lookup. With Pro, the Kill switch also stops these apps. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</p>
+    <h2>It says lookups are stopped</h2>
+    <p>Home says Lookups are stopped. Your DNS provider does not answer. You turned on Encrypted only, so Firewall refuses lookups instead of sending them in plain text. The notification says the same.</p>
+    <ol><li>Wait a moment. It ends on its own when the provider answers again.</li><li>Check that the provider works, on its site or on another network.</li><li>Tap Fix on Home and pick another provider.</li><li>Or turn Encrypted only off under Settings, Protection, DNS, Encrypted lookups. Firewall then uses the plain DNS of the network when the provider fails.</li></ol>
     <h2>It says Private DNS is in the way</h2>
     <p>If you set Private DNS to a provider, Android sends each lookup directly to that provider. Then the firewall does not see the lookups. Tap the warning. Firewall can set Private DNS to Automatic while it runs. When you turn Firewall off, it puts your setting back.</p>
     <p>You can also set it to Automatic or Off yourself, under Network and internet. Turn on DNS over HTTPS in Firewall to keep lookups encrypted.</p>
@@ -475,6 +496,10 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <h2>Stop trackers, keep the app working</h2>
     <ol><li>Open Apps and tap the app.</li><li>Pick Filtered.</li><li>Close the app and open it again.</li></ol>
     <p>The app works as before. Activity shows each tracker that the app tried to reach.</p>
+    <h2>Use NextDNS or Control D</h2>
+    <p>This needs Pro.</p>
+    <ol><li>Open Settings, then DNS, then Encrypted lookups.</li><li>Tap DNS provider and pick Your own address.</li><li>Paste the Private DNS hostname, or the DNS over HTTPS address, from the site of the provider.</li><li>Tap Test and save.</li><li>Optional: turn on Encrypted only, so lookups never go out unencrypted.</li></ol>
+    <p>Keep Private DNS in Android on Off or Automatic.</p>
     <h2>Keep an app off mobile data</h2>
     <ol><li>Open Apps and tap the app.</li><li>Under Can connect on, tap Mobile data to block it there.</li></ol>
     <p>The list then shows Wi-Fi only for that app. Mobile data includes roaming.</p>
@@ -527,6 +552,9 @@ RUNBOOK = '''    <p class="kicker">Runbook</p>
     <h2>Nothing shows in Activity, or Home says Not filtering</h2>
     <p>If you set Private DNS to a provider, Android sends lookups directly to that provider. Firewall does not see them.</p>
     <ol><li>Tap the Private DNS warning on Home.</li><li>Let Firewall set it to Automatic while it runs. You can also set it yourself under Network and internet.</li></ol>
+    <h2>Lookups are stopped</h2>
+    <p>Encrypted only is on and your DNS provider does not answer. Firewall refuses lookups so that none go out in plain text.</p>
+    <ol><li>Wait a moment. It ends on its own when the provider answers again.</li><li>Check that the provider works, on its site or on another network.</li><li>Tap Fix on Home to open Encrypted lookups and pick another provider.</li><li>Or turn Encrypted only off. Firewall then uses the plain DNS of the network when the provider fails.</li></ol>
     <h2>A blocked app still gets online</h2>
     <p>The app had a connection already, or it connects directly to an address without a lookup.</p>
     <ol><li>Close the app and open it again.</li><li>With Pro, turn on the Kill switch. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</li></ol>
