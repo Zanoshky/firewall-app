@@ -70,6 +70,20 @@
             <li class="plate"><b class="n">7:1</b><p>text contrast or more, in every look</p></li>
           </ul>
 
+          <h3 class="part">18 December 2026: blocking Play services by hand, in 1.148</h3>
+          <p class="intro">
+            A review said Firewall no longer blocked Google Play services. Since 1.142 it kept Play services open in
+            every mode, to protect notifications. We checked the new hand block on 18 December 2026.
+          </p>
+          <div class="plate"><ul class="rows one">
+            <li><div><h4>Kept open</h4><p>On an Android 17 emulator, we set Play services to Blocked with Change all. Its lookups still went through, and its row said Kept open.</p></div></li>
+            <li><div><h4>Blocked by hand</h4><p>We chose Blocked on its page and confirmed the warning. In the next 20 seconds, Firewall refused 39 lookups of Play services in the signed 1.148 build.</p></div></li>
+            <li><div><h4>Allowed again</h4><p>We set it to Filtered, then to Blocked with Change all. The hand block was gone, so Play services stayed open, as before.</p></div></li>
+            <li><div><h4>Drawers</h4><p>The warning opens in a drawer at the bottom of the screen. Its back arrow returns to the page of the app. Every other warning and choice in Firewall opens in a drawer too.</p></div></li>
+            <li><div><h4>Phones</h4><p>A Xiaomi 11T Pro with Android 14 and a Mi 9 SE with Android 10 got 1.148 from Google Play. On the Mi 9 SE, the warning opened in the drawer, and Cancel left Play services Filtered.</p></div></li>
+            <li><div><h4>The tests</h4><p>The unit test suite had 739 tests on 18 December 2026. All passed. We walked the signed release on Android 17: an update from 1.146 with the VPN on, and a fresh install. The VPN came back after the update and nothing crashed.</p></div></li>
+          </ul></div>
+
           <h3 class="part">17 December 2026: Encrypted only, in 1.146</h3>
           <p class="intro">
             We checked Encrypted only on 17 December 2026.
