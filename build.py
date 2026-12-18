@@ -122,7 +122,7 @@ INDEX = f'''    <p class="kicker">User guide</p>
       <li>Blocked apps can no longer get through by using other public DNS servers. Firewall now claims about 55 resolver addresses for IPv4 and for IPv6, and the ad code of an app in its own sandbox follows the mode of the app.</li>
       <li>The Allow and Block keys on the new app notification and the restore after a restart are more reliable.</li>
       <li>Settings choices open in a drawer, so pages are shorter.</li>
-      <li>App defaults moved to Protection, the passcode opens in a drawer and Insights shows app icons.</li>
+      <li>Screen off and New apps moved into Protection, the passcode opens in a drawer and Insights shows app icons.</li>
       <li>More apps lists all our apps.</li>
     </ul>
     <h2>Before that, in 1.134</h2>
@@ -271,9 +271,9 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>After a restart or a crash, come back to the page. The page checks again and tells you what changed. Some phones have their own battery setting that Android cannot read. If this phone has one, the page asks you to open it. Choose No restrictions, then tap I set it.</p>
     <h2>Apps: three modes</h2>
     <dl>
-      <dt>Filtered</dt><dd>The app works and Firewall stops trackers. Its lookups go through the firewall, so encryption, tracker blocking and your domain rules apply. New apps start in this mode. To change this, choose Blocked in Settings, Protection, App defaults, New apps.</dd>
+      <dt>Filtered</dt><dd>The app works and Firewall stops trackers. Its lookups go through the firewall, so encryption, tracker blocking and your domain rules apply. New apps start in this mode. To change this, choose Blocked in Settings, Protection, New apps.</dd>
       <dt>Not filtered</dt><dd>The firewall does not touch the app. This costs nothing. Use it for an app that has problems.</dd>
-      <dt>Blocked</dt><dd>The app cannot go online. When it tries, you get a notice with an Allow button. You get this notice one time in 12 hours for each app, at most. To turn the notice off, open Settings, Protection, App defaults, New apps.</dd>
+      <dt>Blocked</dt><dd>The app cannot go online. When it tries, you get a notice with an Allow button. You get this notice one time in 12 hours for each app, at most. To turn the notice off, open Settings, Protection, New apps.</dd>
     </dl>
     <p>Some apps stay open even when they show Blocked. Their row says Kept open, and their page says why. Firewall keeps open the parts of the phone that calls, downloads and the network need. It also keeps open an app that came with the phone when Blocked is only the default: choose Blocked on its page to block it.</p>
     <p>Google Play services is kept open too, because most apps get their notifications through it. To block it anyway, open its page, choose Blocked and confirm the warning. A preset, Change all or an alert never blocks it.</p>
@@ -391,7 +391,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>Firewall can show how much data each app used. This is the same count that Android keeps in its own data usage settings. Firewall needs Usage access for it. Allow it from the app sheet with Allow usage access (Android 10 or newer).</p>
     <p>Then the Apps list shows the data of each app today, and it can sort by Most data. The app sheet shows Today, 7 days and 30 days. For each period, it shows data downloaded, data uploaded, Wi-Fi against mobile data, and a chart of the day. Change all is now in the sort menu. This feature is free.</p>
     <h2>Screen off</h2>
-    <p>Find it in Settings, Protection, App defaults, Screen off. If Block while the screen is off is on, apps cannot go online while you do not use the phone. It starts 1 minute after the screen goes off. A quick look at the clock does not start it. It stops immediately when the screen comes on.</p>
+    <p>Find it in Settings, Protection, Screen off. If Block while the screen is off is on, apps cannot go online while you do not use the phone. It starts 1 minute after the screen goes off. A quick look at the clock does not start it. It stops immediately when the screen comes on.</p>
     <p>The apps under Stay online continue to work. These are your phone app, your messages app and Google Play services. Google Play services carries the notifications for every app. To add music or a messenger, tap Add an app. This feature is free.</p>
     <h2>History</h2>
     <p>Firewall keeps the log on your phone for 7 days. With Pro, you can keep it for 30 or 90 days. Set this in Settings, History and backup, History. A longer history uses more storage.</p>
@@ -415,10 +415,9 @@ GUIDE = '''    <p class="kicker">Guide</p>
     </ul>
     <p>You can export it as CSV. Firewall calculates all of it on this phone from the log. Nothing goes off the phone.</p>
     <h2>Settings</h2>
-    <p>Settings opens from the gear at the top right of each section. Back goes to the section that you came from. From top to bottom, it lists: Setup guide; Look (Look, Language); Protection (How Firewall blocks, App defaults, DNS, Tools); Lock, alerts and backup (App Lock, Alerts and weekly summary, History and backup, Widgets and tiles); Pro and Insider; Privacy; Help and feedback; and About Firewall.</p>
+    <p>Settings opens from the gear at the top right of each section. Back goes to the section that you came from. From top to bottom, it lists: Setup guide; Look (Look, Language); Protection (How Firewall blocks, Screen off, New apps, DNS, Tools); Lock, alerts and backup (App Lock, Alerts and weekly summary, History and backup, Widgets and tiles); Pro (Pro and Insider, More apps); Privacy; Help and feedback; and About Firewall.</p>
     <p>Some rows open a small page with related rows:</p>
     <ul>
-      <li>App defaults has New apps and Screen off.</li>
       <li>DNS has Encrypted lookups, DNS rules, DNS through Tor and Tor through Orbot.</li>
       <li>Tools has DNS Inspector, Open doors, Insights and Automation.</li>
       <li>History and backup has History and Backup and restore.</li>
@@ -426,7 +425,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>Tracker lists and Your domain rules are not in Settings. They are the two tabs of Rules in the bar.</p>
     <dl>
       <dt>Look</dt><dd>Pick Follow the phone, Light, Dark or Black. Black uses true black backgrounds, which save power on OLED screens.</dd>
-      <dt>New apps</dt><dd>This row is under App defaults. It sets if a new app starts as Filtered or Blocked. It also sets if a blocked app that tries to go online shows a notice with Allow.</dd>
+      <dt>New apps</dt><dd>This row is under Protection. It sets if a new app starts as Filtered or Blocked. It also sets if a blocked app that tries to go online shows a notice with Allow.</dd>
       <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols.</dd>
       <dt>Weekly summary (Pro)</dt><dd>This row is under Alerts and weekly summary. One time each week, a notification shows what the firewall stopped. It also shows which tracker companies your apps tried to reach.</dd>
       <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings. The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone.</dd>
@@ -519,7 +518,7 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <h2>Safe search for a child's phone</h2>
     <ol><li>Open Settings, DNS, Encrypted lookups.</li><li>Turn on Forced SafeSearch.</li><li>In the browser, turn off its own Secure DNS.</li><li>Turn on App Lock in Settings, so that nobody can change the setting.</li></ol>
     <h2>Quiet nights</h2>
-    <ol><li>Open Settings, App defaults, Screen off.</li><li>Turn on Block while the screen is off.</li><li>Under Stay online, add the apps that can send you messages, for example your messenger.</li></ol>
+    <ol><li>Open Settings, Screen off.</li><li>Turn on Block while the screen is off.</li><li>Under Stay online, add the apps that can send you messages, for example your messenger.</li></ol>
     <p>It starts one minute after the screen goes off. Calls, messages and Google Play services continue to work.</p>
     <h2>A daily mobile data cap (Pro)</h2>
     <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>When Firewall asks, allow Usage access.</li></ol>
