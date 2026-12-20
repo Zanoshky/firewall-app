@@ -110,7 +110,7 @@ INDEX = f'''    <p class="kicker">User guide</p>
     </ul>
     <h2>Before that, in 1.140</h2>
     <ul>
-      <li>Insider Lifetime: one payment of 49.99 on Google Play for Insider and Pro. It is not a subscription.</li>
+      <li>Insider Lifetime: one payment of 29.99 on Google Play for Insider and Pro. It is not a subscription.</li>
     </ul>
     <h2>Before that, in 1.139</h2>
     <ul>
@@ -242,7 +242,7 @@ INDEX = f'''    <p class="kicker">User guide</p>
     </ul>
     <h2>New in 1.55</h2>
     <ul>
-      <li>Insider Lifetime (1.140) is one payment of 49.99 that unlocks Insider and Pro for good. It is not a subscription.</li>
+      <li>Insider Lifetime (1.140) is one payment of 29.99 that unlocks Insider and Pro for good. It is not a subscription.</li>
       <li>Insider is the optional monthly plan. It gives you new features first. We read your reports first. It adds a mark in About. Since 1.77 it also gives Automation and Open doors. Since 1.78 it also gives No VPN mode.</li>
       <li>Firewall tells you when it does not filter. If Private DNS sends lookups past it, Home, the notification and the widget show Not filtering. A notice tells you when Android stopped Firewall.</li>
       <li>Domain rules accept names in all scripts. Each place that adds a rule counts toward the 3 free rules.</li>
@@ -441,7 +441,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
       <dt>About Firewall</dt><dd>This is the last row. It opens its own page with the version and the credits.</dd>
       <dt>Self check</dt><dd><p>This is the first row in Help and feedback. It has one row for each thing that can stop Firewall. The rows are: if it runs (or Watch only, or No VPN mode), the VPN permission, another VPN that holds the slot, notifications, battery saving, the tracker lists, encrypted lookups, Private DNS and the Kill switch. The tracker lists row also shows the age of the newest downloaded list. Each row has a tick, a ban sign or an info sign.</p><p>It sends only one test lookup of example.com to your own DNS over HTTPS provider. It does this only if encrypted lookups are on and Tor does not carry them. Copy result puts the rows on the clipboard for a support email. The result has no domain, no app name and no address that you looked up.</p></dd>
       <dt>Help and feedback</dt><dd>This row opens its own page. The page has links to this guide and to the form where you report a bug or ask for a feature.</dd>
-      <dt>Pro and Insider</dt><dd><p>This is one page with the Pro row, the Insider plate and the Pro tour. If Firewall helps you, you can support it.</p><p>Insider is an optional subscription, 0.99 a month through Google Play. It pays for bug fixes and new tracker lists. Insiders get Automation, Open doors, No VPN mode and Insights. They get new features before all other users. Each new feature opens to all users on a set date.</p><p>We read their bug reports and ideas first. They get an Insider mark in About with their date.</p><p>Automation and Open doors were part of Pro and moved to Insider in 1.77. No VPN mode moved in 1.78. Apart from those three, no free or Pro feature moves to Insider. After you subscribe, the row says thank you and opens Google Play. You can cancel there at any time.</p><p>Insider Lifetime is a second way to get Insider. It is one payment of 49.99 on Google Play. It unlocks Insider and Pro for good. It is not a subscription, so there is nothing to cancel.</p></dd>
+      <dt>Pro and Insider</dt><dd><p>This is one page with the Pro row, the Insider plate and the Pro tour. If Firewall helps you, you can support it.</p><p>Insider is an optional subscription, 0.99 a month through Google Play. It pays for bug fixes and new tracker lists. Insiders get Automation, Open doors, No VPN mode and Insights. They get new features before all other users. Each new feature opens to all users on a set date.</p><p>We read their bug reports and ideas first. They get an Insider mark in About with their date.</p><p>Automation and Open doors were part of Pro and moved to Insider in 1.77. No VPN mode moved in 1.78. Apart from those three, no free or Pro feature moves to Insider. After you subscribe, the row says thank you and opens Google Play. You can cancel there at any time.</p><p>Insider Lifetime is a second way to get Insider. It is one payment of 29.99 on Google Play. It unlocks Insider and Pro for good. It is not a subscription, so there is nothing to cancel.</p></dd>
       <dt>About</dt><dd>This page shows your version. It also tells you that Firewall has no server of its own.</dd>
     </dl>
     <h2>Always on</h2>
@@ -497,7 +497,7 @@ FAQ = '''    <p class="kicker">Questions</p>
     <h2>What is Insider?</h2>
     <p>Insider is an optional subscription, 0.99 USD or EUR a month, for users who want to help more. It pays for bug fixes and new tracker lists. Insiders get Automation, Open doors and No VPN mode. They get new features before all other users. Each new feature opens to all users on a set date. We read their bug reports and ideas first.</p>
     <p>Insiders get an Insider mark in About with their date. Automation and Open doors were part of Pro and moved to Insider in 1.77. No VPN mode moved in 1.78. Apart from those three, no free or Pro feature moves to Insider. Find it in Settings, on the Pro and Insider page. You can cancel at any time in Google Play.</p>
-    <p>Insider Lifetime is the one time option: one payment of 49.99 on Google Play. It unlocks Insider and Pro for good. It is not a subscription.</p>
+    <p>Insider Lifetime is the one time option: one payment of 29.99 on Google Play. It unlocks Insider and Pro for good. It is not a subscription.</p>
     <h2>Does Firewall send my data anywhere?</h2>
     <p>No. There is no account, no analytics and no server of ours. Lookups that you allow go to the DNS provider that you chose, as they do without the app. Read the <a href="privacy.html">privacy policy</a>.</p>
     </article>'''
@@ -542,7 +542,7 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <ol><li>On the old phone, open Settings, History and backup, Backup and restore, and save a backup.</li><li>Copy the file to the new phone.</li><li>On the new phone, open Settings, History and backup, Backup and restore, Restore from file.</li></ol>
     <p>The backup does not include your passcode and your activity.</p>
     <h2>Get Insider Lifetime</h2>
-    <ol><li>Open Settings, then Pro and Insider.</li><li>Tap Insider Lifetime.</li><li>Google Play shows the price, 49.99. Confirm in Google Play.</li></ol>
+    <ol><li>Open Settings, then Pro and Insider.</li><li>Tap Insider Lifetime.</li><li>Google Play shows the price, 29.99. Confirm in Google Play.</li></ol>
     <p>It is one payment, not a subscription. It unlocks Insider and Pro for good, so there is nothing to cancel.</p>
     <h2>Support Firewall monthly</h2>
     <ol><li>Open Settings, then Pro and Insider.</li><li>Tap Insider.</li><li>Google Play shows the price and how to cancel. Confirm in Google Play.</li></ol>
