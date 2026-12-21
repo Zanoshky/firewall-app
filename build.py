@@ -5,6 +5,21 @@ import pathlib, re, sys
 ROOT = pathlib.Path(__file__).parent / 'docs'
 PLAY = 'https://play.google.com/store/apps/details?id=com.zanoshky.firewall&amp;referrer=utm_source%3Dgithub_guide%26utm_medium%3Dreferral%26utm_campaign%3Dfirewall-2026-11'
 REPO = 'https://github.com/Zanoshky/firewall-app'
+SITE = 'https://zanoshky.github.io/firewall-app/'
+PLAYURL = 'https://play.google.com/store/apps/details?id=com.zanoshky.firewall'
+HOME_TITLE = 'Firewall: no root blocker for Android'
+HOME_DESC = 'Firewall blocks trackers and apps on Android with no root. It has DNS over HTTPS and a log of every lookup. Free, with an optional Pro.'
+LD = """{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Firewall: No Root Blocker",
+  "operatingSystem": "Android 10 or later",
+  "applicationCategory": "SecurityApplication",
+  "description": "A firewall for Android that needs no root. It blocks trackers, uses DNS over HTTPS and logs every name your phone looks up. Free, with optional in-app purchases.",
+  "url": "https://play.google.com/store/apps/details?id=com.zanoshky.firewall",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free to use. Pro and Insider are optional in-app purchases on Google Play."},
+  "publisher": {"@type": "Person", "name": "Marko Zanoški", "url": "https://zanoski.com"}
+}"""
 PAGES = [('index.html', 'Home'), ('guide.html', 'Guide'), ('cookbook.html', 'Cookbook'), ('runbook.html', 'Runbook'), ('faq.html', 'Questions'), ('report.html', 'Report a bug')]
 
 EXTRA = [('privacy.html', 'Privacy policy', 'The Firewall privacy policy. Firewall collects nothing. This page explains each permission.'),
@@ -13,18 +28,26 @@ EXTRA = [('privacy.html', 'Privacy policy', 'The Firewall privacy policy. Firewa
          ('changelog.html', 'What is new', 'The changes in each released version of Firewall, newest first.')]
 
 def shell(file, title, desc, body):
+    home = file == 'index.html'
+    full = HOME_TITLE if home else f'{title} · Firewall user guide'
+    url = SITE if home else SITE + file
+    ld = f'<script type="application/ld+json">{LD}</script>\n' if home else ''
     nav = ''.join(f'<a href="{f}"{" aria-current=\"page\"" if f == file else ""}>{n}</a>' for f, n in PAGES)
     return f'''<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Firewall user guide</title>
+<title>{full}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
 <meta name="theme-color" content="#0c1116">
-<meta property="og:title" content="{title} · Firewall user guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{full}">
 <meta property="og:description" content="{desc}">
-<link rel="icon" href="img/icon-192.png" type="image/png">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}img/screen-apps.webp">
+{ld}<link rel="icon" href="img/icon-192.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -55,7 +78,8 @@ def shot(name, alt, cap):
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Firewall</h1>
-    <p class="sub">Firewall is a firewall for Android that needs no root. It has tracker blocking, DNS over HTTPS and a log of every name that your phone looks up. You decide for each app what the firewall does with it. Firewall is free. Pro and Insider are optional. Insider is a monthly plan or one payment, Insider Lifetime.</p>
+    <p class="sub">Firewall is a firewall for Android 10 and up that needs no root. It has tracker blocking, DNS over HTTPS and a log of every name that your phone looks up. You decide for each app what the firewall does with it. A local VPN reads only the names that your phone looks up, so your traffic does not go through us. There are no ads, no account and no analytics. Using Firewall costs nothing. Pro is one optional payment of 2.49 (1.99 in some countries). Insider is optional, 0.99 a month, and Insider Lifetime is one payment of 29.99.</p>
+    <p><a class="btn main" href="{PLAY}">Get it on Google Play</a></p>
     <div class="shots">
       {shot("apps", "The app list shows the lookups of each app. Chrome, Calendar and Phosphor are Filtered, Vinyl is Blocked, and the bar at the bottom ends in Settings.", "Apps: Not filtered, Filtered or Blocked")}
       {shot("activity", "Activity shows 3.7K lookups, 1.0K blocked and 98% encrypted. It also shows why Firewall stopped lookups: tracker lists, your rules and blocked apps.", "Activity")}
@@ -644,7 +668,7 @@ REPORT = f'''    <p class="kicker">Report</p>
 bad = 0
 PARTS = pathlib.Path(__file__).parent / 'parts'
 ALL = list(zip(PAGES,
-        ['The user guide for Firewall. Firewall is the no root firewall for Android, with tracker blocking and DNS over HTTPS.',
+        [HOME_DESC,
          'How to use Firewall: app modes, domain rules, tracker lists, encrypted lookups, activity, alerts, data caps and settings.',
          'Short Firewall recipes: stop trackers, keep an app off mobile data, safe search, quiet nights, data caps and more.',
          'What to do when something in Firewall goes wrong: a broken app, the VPN stops, Activity is empty, the Kill switch, Pro and the subscription.',
@@ -658,4 +682,7 @@ for (file, title), desc, body in ALL:
         bad += 1; print(file, 'dash near', text[max(0, m.start() - 30):m.end() + 30].replace('\n', ' '))
     (ROOT / file).write_text(html)
     print('built', file)
+pages = [f for f, _ in PAGES] + [f for f, _, _ in EXTRA]
+sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{SITE if f == "index.html" else SITE + f}</loc></url>\n' for f in pages) + '</urlset>\n'
+(ROOT / 'sitemap.xml').write_text(sm)
 sys.exit(1 if bad else 0)
