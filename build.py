@@ -73,21 +73,31 @@ def shell(file, title, desc, body):
 </html>
 '''
 
+NEW_SHOTS = {"apps", "activity", "trackers"}  # captured at 1080 x 2400
+
 def shot(name, alt, cap):
-    return f'<figure><img src="img/screen-{name}.webp" alt="{alt}" width="560" height="1152" loading="lazy"><figcaption>{cap}</figcaption></figure>'
+    return f'<figure><img src="img/screen-{name}.webp" alt="{alt}" width="560" height="{1244 if name in NEW_SHOTS else 1152}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
 
 INDEX = f'''    <p class="kicker">User guide</p>
     <h1>Firewall</h1>
     <p class="sub">Firewall is a firewall for Android 10 and up that needs no root. It has tracker blocking, DNS over HTTPS and a log of every name that your phone looks up. You decide for each app what the firewall does with it. A local VPN reads only the names that your phone looks up, so your traffic does not go through us. There are no ads, no account and no analytics. Using Firewall costs nothing. Pro is one optional payment of 2.49 (1.99 in some countries). Insider is optional, 0.99 a month, and Insider Lifetime is one payment of 29.99.</p>
     <p><a class="btn main" href="{PLAY}">Get it on Google Play</a></p>
     <div class="shots">
-      {shot("apps", "The app list shows the lookups of each app. Chrome, Calendar and Phosphor are Filtered, Vinyl is Blocked, and the bar at the bottom ends in Settings.", "Apps: Not filtered, Filtered or Blocked")}
-      {shot("activity", "Activity shows 3.7K lookups, 1.0K blocked and 98% encrypted. It also shows why Firewall stopped lookups: tracker lists, your rules and blocked apps.", "Activity")}
+      {shot("apps", "The app list is sorted by data. It shows the data and the lookups of each app. Hyprtile is marked Wi-Fi only, the apps are Filtered and Bloat Ban is Blocked. The bar at the bottom has Home, Apps, Activity and Rules.", "Apps: Not filtered, Filtered or Blocked")}
+      {shot("activity", "Activity shows 3.9K lookups, 1.1K blocked and 98% encrypted. It also shows why Firewall stopped lookups: tracker lists, your rules and blocked apps.", "Activity")}
       {shot("settings", "Settings shows Look, then Protection with Encrypted lookups, Tracker lists, Your domain rules and New apps.", "Settings")}
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
-      {shot("trackers", "Tracker lists shows tracker blocking on, with 129 names loaded and 848 blocked. It also shows the memory that the lists use.", "Tracker lists")}
+      {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
-    <h2>New in 1.149</h2>
+    <h2>New in 1.152</h2>
+    <ul>
+      <li>Pro has many more lists, in groups: ads and trackers, the trackers that phone makers build in, harmful sites, adult sites, gambling, social networks, and lists by language. The built in list stays free.</li>
+      <li>Each list is one row with its state and a switch. Tap a list to read what it does and which server it comes from. There you can also refresh it, view its names or take it out.</li>
+      <li>The list page keeps its place while a list loads. It no longer says that blocking is off during that time.</li>
+      <li>The texts of the app are corrected in Chinese, Czech, Dutch, Greek, Hungarian, Italian, Polish, Romanian, Swedish, Thai, Ukrainian and Vietnamese.</li>
+      <li>On a tablet or phone that you hold sideways, the page of an app opens fully.</li>
+    </ul>
+    <h2>Before that, in 1.149</h2>
     <ul>
       <li>Every row in Settings now shows its icon. The on and off rows, such as Kill switch, Encrypted only, Screen off, App Lock and the alerts, had none before.</li>
     </ul>
@@ -313,7 +323,15 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>The more specific rule wins, so you can block a domain and allow one name in it. Rules apply immediately, for every app set to Filtered. Names in all scripts work, for example bücher.de. A name can have up to 253 characters.</p>
     <p>Free: You get 3 rules, block and allow together. This is the same if you add them here, from Activity or from the page of an app. Pro: You get as many rules as you want, and wildcards. A star in any other position, as in <code>ads.*</code> or <code>*tracker*</code>, matches any text in its position.</p>
     <h2>Tracker lists</h2>
-    <p>Find them in Rules, on the Tracker lists tab. Firewall compares each lookup with known tracker, ad and fingerprinting domains. The bundled list works immediately. With Pro, you can add the community lists (HaGeZi, OISD, 1Hosts, Steven Black, AdGuard) and refresh them.</p>
+    <p>Find them in Rules, on the Tracker lists tab. Firewall compares each lookup with known tracker, ad and fingerprinting domains. The bundled list works immediately. With Pro, you can turn on more lists. They are in groups:</p>
+    <ul>
+      <li>Ads and trackers: general lists, for example from HaGeZi, OISD, 1Hosts, Steven Black and AdGuard.</li>
+      <li>Built in by the maker: the trackers of Samsung, Xiaomi, Huawei, Oppo and Realme, Vivo, Amazon, Apple, Microsoft and TikTok.</li>
+      <li>Harmful sites: dangerous sites, fake shops and hidden coin miners.</li>
+      <li>Topics to keep away: adult sites, gambling and social networks.</li>
+      <li>By language: local ads and trackers. These lists hold few names, because most of their rules hide parts of a page, which only a browser can do.</li>
+    </ul>
+    <p>The switch of a list downloads it and turns it on. Tap the row to open the list. There you can read what it does and which server it comes from. You can also refresh it, view its names or take it out.</p>
     <p>You can also add your own list with its https link. The list can be a hosts file, a plain list of domains or an adblock style list. Firewall downloads the lists one time and keeps them on the phone. The page shows how many names they have and how much memory they use.</p>
     <p>Refresh daily downloads your lists again one time each day. If a download fails, Firewall keeps the copy that you have. Four rows on its card set how it works:</p>
     <ul>
