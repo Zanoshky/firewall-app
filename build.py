@@ -89,7 +89,23 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
-    <h2>New in 1.152</h2>
+    <h2>New in 1.159</h2>
+    <ul>
+      <li>New light look: clear blue and white. A finished step is blue everywhere.</li>
+      <li>Pair on this phone is the first way to connect, with no second app. Firewall also works with Shevery, next to Shizuku.</li>
+      <li>In Settings, tap a question to read its answer. Setup guides show one card for each step. A key that cannot go on yet says what is missing.</li>
+      <li>Every row in Settings now has a title and one short line. Alerts and Weekly summary have their own pages.</li>
+      <li>Activity shows app icons and short numbers. Its counts of your apps match Home.</li>
+      <li>Help has Share debug bundle, free. Self check is in Help too.</li>
+      <li>App Lock also locks again after a restore, a Google Play sheet or a pairing step, and open drawers close.</li>
+      <li>A backup keeps your own DNS address (Pro).</li>
+      <li>In No VPN mode, the Quick Settings tile does not take the VPN place of another app.</li>
+      <li>On Android 10 and 11, Allow on a blocked app notice waits until you unlock the phone.</li>
+      <li>Your long history (Pro) is kept until Google Play has confirmed Pro.</li>
+      <li>The Activity tab no longer freezes on slow phones, and a crash when the firewall starts on some phones is fixed.</li>
+      <li>On the page How Firewall blocks, the card tells you when protection is down.</li>
+    </ul>
+    <h2>Before that, in 1.152</h2>
     <ul>
       <li>Pro has many more lists, in groups: ads and trackers, the trackers that phone makers build in, harmful sites, adult sites, gambling, social networks, and lists by language. The built in list stays free.</li>
       <li>Each list is one row with its state and a switch. Tap a list to read what it does and which server it comes from. There you can also refresh it, view its names or take it out.</li>
@@ -378,9 +394,9 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <h2>Alerts (Pro)</h2>
     <dl>
       <dt>New apps</dt><dd>This alert tells you when a new app goes online. You can allow or block the app from the notification. If App Lock is on, the notification only opens the app.</dd>
-      <dt>New tracker companies</dt><dd>This alert tells you when an app reaches a tracker company for the first time. For a new app, Firewall has no history. For this reason, it gives that app one day to show its usual companies without alerts.</dd>
+      <dt>New trackers</dt><dd>This alert tells you when an app reaches a tracker company for the first time. For a new app, Firewall has no history. For this reason, it gives that app one day to show its usual companies without alerts.</dd>
     </dl>
-    <p>Turn the alerts on in Settings, under Alerts and weekly summary.</p>
+    <p>Turn the alerts on in Settings, under Alerts.</p>
     <h2>Daily mobile data cap (Pro)</h2>
     <p>Open the page of an app from the Apps tab and tap Daily mobile data cap. When the app uses that much mobile data in one day, Firewall stops its new connections on mobile data until midnight. Wi-Fi still works. Android counts the data, so Firewall needs Usage access.</p>
     <p>The app takes you to that screen. Caps need Android 10 or newer. A cap cannot stop an app set to Not filtered.</p>
@@ -405,7 +421,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
       <li>Connected: Firewall has a connection now.</li>
     </ol>
     <p>When the phone connects, the row shows Ready. No VPN mode (Insider) uses the same connection. After a phone restart, turn Wireless debugging on again (Android 12 and newer). On Android 10 and 11, run adb tcpip 5555 again.</p>
-    <p>The second way is Shizuku, a free helper app. Only the system tools of Android can switch off the internet of another app. Shizuku gives Firewall that one power without root. Turn the switch on.</p>
+    <p>The second way is Shizuku, a free helper app. Shevery, a similar helper, also works. Only the system tools of Android can switch off the internet of another app. Shizuku gives Firewall that one power without root. Turn the switch on.</p>
     <p>The page then shows one step at a time: get Shizuku, start it, allow Firewall. After a phone restart, open Shizuku and tap Start one time. Firewall reminds you. Until then, Blocked works the usual way.</p>
     <p>If you turn the Kill switch or the firewall off, every app gets its connection back. The Kill switch does not cut off some parts of the phone. These are Firewall, Shizuku, the network stack, calls, Settings and the launcher. It cuts off Google Play services only if you blocked it on its page and confirmed the warning. It cuts off an app that came with the phone only if you blocked it yourself. With Shizuku, Firewall can also handle strict Private DNS without the adb command.</p>
     <h2>No VPN mode (Insider)</h2>
@@ -437,7 +453,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>Firewall can show how much data each app used. This is the same count that Android keeps in its own data usage settings. Firewall needs Usage access for it. Allow it from the app sheet with Allow usage access (Android 10 or newer).</p>
     <p>Then the Apps list shows the data of each app today, and it can sort by Most data. The app sheet shows Today, 7 days and 30 days. For each period, it shows data downloaded, data uploaded, Wi-Fi against mobile data, and a chart of the day. Change all is now in the sort menu. This feature is free.</p>
     <h2>Screen off</h2>
-    <p>Find it in Settings, Protection, Screen off. If Block while the screen is off is on, apps cannot go online while you do not use the phone. It starts 1 minute after the screen goes off. A quick look at the clock does not start it. It stops immediately when the screen comes on.</p>
+    <p>Find it in Settings, Protection, Screen off. If Block with screen off is on, apps cannot go online while you do not use the phone. It starts 1 minute after the screen goes off. A quick look at the clock does not start it. It stops immediately when the screen comes on.</p>
     <p>The apps under Stay online continue to work. These are your phone app, your messages app and Google Play services. Google Play services carries the notifications for every app. To add music or a messenger, tap Add an app. This feature is free.</p>
     <h2>History</h2>
     <p>Firewall keeps the log on your phone for 7 days. With Pro, you can keep it for 30 or 90 days. Set this in Settings, History and backup, History. A longer history uses more storage.</p>
@@ -461,7 +477,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     </ul>
     <p>You can export it as CSV. Firewall calculates all of it on this phone from the log. Nothing goes off the phone.</p>
     <h2>Settings</h2>
-    <p>Settings opens from the gear at the top right of each section. Back goes to the section that you came from. From top to bottom, it lists: Setup guide; Look (Look, Language); Protection (How Firewall blocks, Screen off, New apps, DNS, Tools); Lock, alerts and backup (App Lock, Alerts and weekly summary, History and backup, Widgets and tiles); Pro (Pro and Insider, More apps); Privacy; Help and feedback; and About Firewall.</p>
+    <p>Settings opens from the gear at the top right of each section. Back goes to the section that you came from. From top to bottom, it lists: Setup guide; Look (Look, Language); Protection (How Firewall blocks, Screen off, New apps, DNS, Tools); Lock, alerts and backup (App Lock, Alerts, Weekly summary, History and backup, Widgets and tiles); Pro (Pro and Insider, More apps); Privacy; Help and feedback; and About Firewall.</p>
     <p>Some rows open a small page with related rows:</p>
     <ul>
       <li>DNS has Encrypted lookups, DNS rules, DNS through Tor and Tor through Orbot.</li>
@@ -472,17 +488,17 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <dl>
       <dt>Look</dt><dd>Pick Follow the phone, Light, Dark or Black. Black uses true black backgrounds, which save power on OLED screens.</dd>
       <dt>New apps</dt><dd>This row is under Protection. It sets if a new app starts as Filtered or Blocked. It also sets if a blocked app that tries to go online shows a notice with Allow.</dd>
-      <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols.</dd>
-      <dt>Weekly summary (Pro)</dt><dd>This row is under Alerts and weekly summary. One time each week, a notification shows what the firewall stopped. It also shows which tracker companies your apps tried to reach.</dd>
-      <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings. The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone.</dd>
+      <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols. App Lock locks again each time you leave Firewall, also after a restore, a Google Play sheet or a pairing step. Drawers that were open close, and nothing under the lock can be reached.</dd>
+      <dt>Weekly summary (Pro)</dt><dd>This row is in the group Lock, alerts and backup. One time each week, a notification shows what the firewall stopped. It also shows which tracker companies your apps tried to reach.</dd>
+      <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings and your own DNS address (Pro). The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone.</dd>
       <dt>Privacy</dt><dd>This row opens its own page. The page shows the promises of Firewall: no ads, no tracking, no analytics, no account, no AI. Then it shows each permission that Firewall asks for, and why. Firewall does not ask for location, contacts, camera or microphone.</dd>
-      <dt>Add to Quick Settings</dt><dd>This row is on the Widgets and tiles page. Android asks you to confirm. Then the Firewall tile turns the firewall on or off from the swipe down panel. Under its name, the tile shows its state. Two more tiles, Watch only and Kill switch (Pro), are on the same page. Before Android 13, the page shows the manual procedure: Swipe down two times, tap the pencil and move Firewall into your tiles.</dd>
+      <dt>Add to Quick Settings</dt><dd>This row is on the Widgets and tiles page. Android asks you to confirm. Then the Firewall tile turns the firewall on or off from the swipe down panel. Under its name, the tile shows its state. Two more tiles, Watch only and Kill switch (Pro), are on the same page. In No VPN mode, the tile does not touch the VPN place of another app. Before Android 13, the page shows the manual procedure: Swipe down two times, tap the pencil and move Firewall into your tiles.</dd>
       <dt>Add the controls widget</dt><dd>This row is on the Widgets and tiles page. It adds a Firewall controls widget with keys for Protection, Watch only and the Kill switch. Watch only and the Kill switch are part of Pro.</dd>
       <dt>Add the Stopped today widget</dt><dd>This row is on the Widgets and tiles page. The widget lists the apps that Firewall stopped most today.</dd>
       <dt>Add the widget</dt><dd>This row is on the Widgets and tiles page. It puts the Firewall status widget on your home screen. The widget shows a ring for the share of lookups that Firewall stopped today, with the count in the ring. It has one key to turn the firewall on or off. If your launcher cannot add it from here, touch and hold an empty area on the home screen. Then tap Widgets and pick Firewall.</dd>
       <dt>About Firewall</dt><dd>This is the last row. It opens its own page with the version and the credits.</dd>
       <dt>Self check</dt><dd><p>This is the first row in Help and feedback. It has one row for each thing that can stop Firewall. The rows are: if it runs (or Watch only, or No VPN mode), the VPN permission, another VPN that holds the slot, notifications, battery saving, the tracker lists, encrypted lookups, Private DNS and the Kill switch. The tracker lists row also shows the age of the newest downloaded list. Each row has a tick, a ban sign or an info sign.</p><p>It sends only one test lookup of example.com to your own DNS over HTTPS provider. It does this only if encrypted lookups are on and Tor does not carry them. Copy result puts the rows on the clipboard for a support email. The result has no domain, no app name and no address that you looked up.</p></dd>
-      <dt>Help and feedback</dt><dd>This row opens its own page. The page has links to this guide and to the form where you report a bug or ask for a feature.</dd>
+      <dt>Help and feedback</dt><dd>This row opens its own page. The page has Self check, links to this guide and to the form where you report a bug or ask for a feature, and Share debug bundle. The bundle is free. It holds versions, settings, counters and recent events, with no domains and no app names.</dd>
       <dt>Pro and Insider</dt><dd><p>This is one page with the Pro row, the Insider plate and the Pro tour. If Firewall helps you, you can support it.</p><p>Insider is an optional subscription, 0.99 a month through Google Play. It pays for bug fixes and new tracker lists. Insiders get Automation, Open doors, No VPN mode and Insights. They get new features before all other users. Each new feature opens to all users on a set date.</p><p>We read their bug reports and ideas first. They get an Insider mark in About with their date.</p><p>Automation and Open doors were part of Pro and moved to Insider in 1.77. No VPN mode moved in 1.78. Apart from those three, no free or Pro feature moves to Insider. After you subscribe, the row says thank you and opens Google Play. You can cancel there at any time.</p><p>Insider Lifetime is a second way to get Insider. It is one payment of 29.99 on Google Play. It unlocks Insider and Pro for good. It is not a subscription, so there is nothing to cancel.</p></dd>
       <dt>About</dt><dd>This page shows your version. It also tells you that Firewall has no server of its own.</dd>
     </dl>
@@ -564,7 +580,7 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <h2>Safe search for a child's phone</h2>
     <ol><li>Open Settings, DNS, Encrypted lookups.</li><li>Turn on Forced SafeSearch.</li><li>In the browser, turn off its own Secure DNS.</li><li>Turn on App Lock in Settings, so that nobody can change the setting.</li></ol>
     <h2>Quiet nights</h2>
-    <ol><li>Open Settings, Screen off.</li><li>Turn on Block while the screen is off.</li><li>Under Stay online, add the apps that can send you messages, for example your messenger.</li></ol>
+    <ol><li>Open Settings, Screen off.</li><li>Turn on Block with screen off.</li><li>Under Stay online, add the apps that can send you messages, for example your messenger.</li></ol>
     <p>It starts one minute after the screen goes off. Calls, messages and Google Play services continue to work.</p>
     <h2>A daily mobile data cap (Pro)</h2>
     <ol><li>Open Apps and tap the app.</li><li>Tap Daily mobile data cap and pick an amount.</li><li>When Firewall asks, allow Usage access.</li></ol>
