@@ -89,7 +89,14 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
-    <h2>New in 1.159</h2>
+    <h2>New in 1.162</h2>
+    <ul>
+      <li>To pair, you tap the six digits of the code on number keys right in the notification of Firewall. No keyboard is needed. The old field stays behind Use the keyboard.</li>
+      <li>The Language page works again after you pick a language.</li>
+      <li>Your long history (Pro) is kept until Google Play has answered.</li>
+      <li>The No VPN page says what is true without Insider: No VPN mode comes with Insider, and you can set up the connection first.</li>
+    </ul>
+    <h2>Before that, in 1.159</h2>
     <ul>
       <li>New light look: clear blue and white. A finished step is blue everywhere.</li>
       <li>Pair on this phone is the first way to connect, with no second app. Firewall also works with Shevery, next to Shizuku.</li>
@@ -412,7 +419,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>It needs Android 13 or newer and a connection to the system tools of Android. Under the Kill switch switch, choose how to connect. The choices are Connect on this phone, Shizuku, or root if the phone has root. On Android 12 and newer, Connect on this phone has the name Pair on this phone.</p>
     <h2>Pair on this phone</h2>
     <p>Open the gear at the top right of Home, then How Firewall blocks, then Kill switch. Pair on this phone needs no second app.</p>
-    <p>On Android 12 and newer, four steps tick themselves when Android confirms them: Developer options on, On Wi-Fi, Type the pairing code, Connected. To get the code, open Wireless debugging and tap Pair device with pairing code. Type the six digits into the box in the notification of Firewall.</p>
+    <p>On Android 12 and newer, four steps tick themselves when Android confirms them: Developer options on, On Wi-Fi, Tap the pairing code, Connected. To get the code, open Wireless debugging and tap Pair device with pairing code. Open the notification of Firewall and tap the six digits on its number keys. Prefer a keyboard? Tap Use the keyboard.</p>
     <p>On Android 10 and 11, the app cannot pair. The name of the row is Connect on this phone. Do these steps:</p>
     <ol>
       <li>Developer options on: Turn on Developer options.</li>
@@ -588,7 +595,7 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <ol><li>Set the app to Blocked.</li><li>Open Settings, How Firewall blocks, and turn on the Kill switch under Normal.</li><li>Pick how to connect: Pair on this phone, Shizuku or root.</li><li>Follow the steps.</li></ol>
     <p>It needs Android 13 or newer. After a restart, connect again. Use the Pair on this phone recipes below, or open Shizuku and tap Start.</p>
     <h2>Pair on this phone, Android 12 or newer</h2>
-    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Type the pairing code, Connected.</li><li>Open Wireless debugging and tap Pair device with pairing code.</li><li>Type the six digits into the box in the notification of Firewall.</li></ol>
+    <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch.</li><li>Pick Pair on this phone. Four steps tick themselves: Developer options on, On Wi-Fi, Tap the pairing code, Connected.</li><li>Open Wireless debugging and tap Pair device with pairing code.</li><li>Open the notification of Firewall and tap the six digits on its number keys. Prefer a keyboard? Tap Use the keyboard.</li></ol>
     <p>You do not need a second app. After a restart, turn Wireless debugging on again.</p>
     <h2>Connect on this phone, Android 10 and 11</h2>
     <ol><li>Tap the gear at the top right of Home, then How Firewall blocks, then Kill switch, and pick Connect on this phone.</li><li>Turn Developer options and USB debugging on.</li><li>Plug the phone into a computer and run adb tcpip 5555.</li><li>When Android asks to allow USB debugging, tick Always allow from this computer and tap Allow.</li></ol>
@@ -635,7 +642,8 @@ RUNBOOK = '''    <p class="kicker">Runbook</p>
     <p>Until then, Blocked works the usual way.</p>
     <h2>Firewall rejects the pairing code</h2>
     <p>The six digit code works only while the Pair device with pairing code box stays open on the phone. The code changes each time that the box opens.</p>
-    <ol><li>Open Wireless debugging and tap Pair device with pairing code. Keep that box open.</li><li>Pull down the notification of Firewall. Tap the box and type the six digits that show now.</li><li>If Firewall still refuses the code, close the box and open it again to get a new code.</li><li>Type the new code.</li></ol>
+    <ol><li>Open Wireless debugging and tap Pair device with pairing code. Keep that box open.</li><li>Pull down the notification of Firewall. Tap the six digits that show now on its number keys. Prefer a keyboard? Tap Use the keyboard.</li><li>If Firewall still refuses the code, close the box and open it again to get a new code.</li><li>Tap the new code.</li></ol>
+    <p>If the keyboard does not react in the notification, use the number keys in the notification. They need no keyboard.</p>
     <p>The phone must be on Wi-Fi. Any Wi-Fi works, with or without internet.</p>
     <h2>A pairing step is stuck after a restart</h2>
     <p>Wireless debugging switches off when the phone restarts. Then the steps wait again.</p>
