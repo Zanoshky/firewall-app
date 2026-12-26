@@ -89,7 +89,14 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
-    <h2>New in 1.162</h2>
+    <h2>New in 1.163</h2>
+    <ul>
+      <li>New: Rule changes. See which app or domain you blocked or allowed, and when. Tap a line, then tap Undo. It works days later and after a restart, also for a whole preset.</li>
+      <li>An Undo never touches a rule that you changed again later.</li>
+      <li>Each line says if a notification, Automation or another app made the change.</li>
+      <li>In Settings, long page titles break with a hyphen when the text is big.</li>
+    </ul>
+    <h2>Before that, in 1.162</h2>
     <ul>
       <li>To pair, you tap the six digits of the code on number keys right in the notification of Firewall. No keyboard is needed. The old field stays behind Use the keyboard.</li>
       <li>The Language page works again after you pick a language.</li>
@@ -339,7 +346,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <p>Some apps stay open even when they show Blocked. Their row says Kept open, and their page says why. Firewall keeps open the parts of the phone that calls, downloads and the network need. It also keeps open an app that came with the phone when Blocked is only the default: choose Blocked on its page to block it.</p>
     <p>Google Play services is kept open too, because most apps get their notifications through it. To block it anyway, open its page, choose Blocked and confirm the warning. A preset, Change all or an alert never blocks it.</p>
     <p>Changes apply immediately. An app that runs already can keep the connections that it opened before. To stop them, close the app and open it again.</p>
-    <p>Change all sets every app in the list that you see. Undo puts each app back. The apps that went online most recently are at the top. Tap the row of an app to open its own page.</p>
+    <p>Change all sets every app in the list that you see. Undo puts each app back. You can also undo it later in Settings, History and backup, Rule changes. The apps that went online most recently are at the top. Tap the row of an app to open its own page.</p>
     <p>The page of an app shows what the app looked up and which tracker companies it reached. It also shows if those companies got through.</p>
     <h2>Your domain rules</h2>
     <p>Find them in Rules, on the Your domain rules tab. They are a block list and an allow list for ordinary websites. They are separate from the tracker lists. A rule covers the domain and all names under it. If you block google.com, you also block www.google.com and mail.google.com.</p>
@@ -489,7 +496,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <ul>
       <li>DNS has Encrypted lookups, DNS rules, DNS through Tor and Tor through Orbot.</li>
       <li>Tools has DNS Inspector, Open doors, Insights and Automation.</li>
-      <li>History and backup has History and Backup and restore.</li>
+      <li>History and backup has Rule changes, History, and Backup and restore.</li>
     </ul>
     <p>Tracker lists and Your domain rules are not in Settings. They are the two tabs of Rules in the bar.</p>
     <dl>
@@ -497,6 +504,7 @@ GUIDE = '''    <p class="kicker">Guide</p>
       <dt>New apps</dt><dd>This row is under Protection. It sets if a new app starts as Filtered or Blocked. It also sets if a blocked app that tries to go online shows a notice with Allow.</dd>
       <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols. App Lock locks again each time you leave Firewall, also after a restore, a Google Play sheet or a pairing step. Drawers that were open close, and nothing under the lock can be reached.</dd>
       <dt>Weekly summary (Pro)</dt><dd>This row is in the group Lock, alerts and backup. One time each week, a notification shows what the firewall stopped. It also shows which tracker companies your apps tried to reach.</dd>
+      <dt>Rule changes</dt><dd>This row is under History and backup. It lists what you changed in the rules, newest first, by day: an app that you set to another mode, a preset, what new apps start as, a domain rule and a restored backup. Tap a line to see what it did. Undo puts it back, also days later and after a restart. Undo leaves alone each rule that you changed again later. Search finds a change by the name of an app or a domain. The list keeps the last 300 changes for at most 90 days, only on this phone. It does not list switches such as Tracker blocking or Encrypted lookups. Clear the list empties it, and your rules stay.</dd>
       <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings and your own DNS address (Pro). The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone.</dd>
       <dt>Privacy</dt><dd>This row opens its own page. The page shows the promises of Firewall: no ads, no tracking, no analytics, no account, no AI. Then it shows each permission that Firewall asks for, and why. Firewall does not ask for location, contacts, camera or microphone.</dd>
       <dt>Add to Quick Settings</dt><dd>This row is on the Widgets and tiles page. Android asks you to confirm. Then the Firewall tile turns the firewall on or off from the swipe down panel. Under its name, the tile shows its state. Two more tiles, Watch only and Kill switch (Pro), are on the same page. In No VPN mode, the tile does not touch the VPN place of another app. Before Android 13, the page shows the manual procedure: Swipe down two times, tap the pencil and move Firewall into your tiles.</dd>
@@ -533,6 +541,7 @@ FAQ = '''    <p class="kicker">Questions</p>
     <p>No. Firewall protects the Wi-Fi calling and VoLTE parts of Qualcomm, Samsung and MediaTek phones, so calls keep working.</p>
     <h2>An app or a site stopped working</h2>
     <p>Open Activity and find its lookups that show as stopped. If you blocked the app itself, tap the entry and pick Allow. You can also tap Allow on the notice. If the app is not blocked, pick always allow for that name. You can also set the app to Filtered or Not filtered on the Apps tab. If a tracker list blocked a name that the app needs, add an allow rule in Rules, on the Your domain rules tab.</p>
+    <p>Did it work before you changed something? Open Settings, History and backup, Rule changes, tap the change and tap Undo.</p>
     <h2>I blocked an app, but it still works</h2>
     <p>Close the app and open it again. An app that runs already can keep the connections that it opened before. A firewall that works on names cannot stop an app that connects directly to an address without a name lookup. With Pro, the Kill switch also stops these apps. It needs Android 13 or newer, and a connection on this phone or with Shizuku.</p>
     <h2>It says lookups are stopped</h2>
@@ -584,6 +593,8 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <h2>Block a site in every app</h2>
     <ol><li>Open Rules, then the Your domain rules tab.</li><li>Add the domain to the block list, for example example.com.</li></ol>
     <p>The rule covers www.example.com and all other names under it. It applies to every app set to Filtered.</p>
+    <h2>Undo a rule from yesterday</h2>
+    <ol><li>Open Settings, History and backup, Rule changes.</li><li>Find the line, for example Gmail, Blocked.</li><li>Tap the line, then tap Undo.</li></ol>
     <h2>Safe search for a child's phone</h2>
     <ol><li>Open Settings, DNS, Encrypted lookups.</li><li>Turn on Forced SafeSearch.</li><li>In the browser, turn off its own Secure DNS.</li><li>Turn on App Lock in Settings, so that nobody can change the setting.</li></ol>
     <h2>Quiet nights</h2>
@@ -624,6 +635,7 @@ RUNBOOK = '''    <p class="kicker">Runbook</p>
     <h2>An app or a site stopped working</h2>
     <p>Firewall stopped something that the app needs: the app itself, a tracker list, or one of your rules.</p>
     <ol><li>Open Activity and find its lookups marked as stopped.</li><li>Tap one and pick Always allow, or Allow for a blocked app.</li><li>If the app still does not work, set it to Not filtered on the Apps tab.</li><li>Close the app and open it again.</li></ol>
+    <p>If it worked before you changed a rule, open Settings, History and backup, Rule changes, and undo that change.</p>
     <h2>Firewall turned itself off</h2>
     <p>Android allows one VPN at a time, so another VPN app stops Firewall. Some phones also stop apps in the background to save battery.</p>
     <ol><li>Switch Firewall on again from Home or the Quick Settings tile.</li><li>Open Android settings, Apps, Firewall, Battery and pick Unrestricted.</li><li>Open Network and internet, VPN, Firewall and turn on Always on VPN.</li></ol>
