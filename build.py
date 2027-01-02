@@ -89,8 +89,8 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
-    <h2>In the next update</h2>
-    <p>These changes are in Firewall 1.167. They reach you with the next update from Google Play.</p>
+    <h2>New in 1.167</h2>
+    <p>These changes are in Firewall 1.167, now on Google Play.</p>
     <ul>
       <li>Keys, the bottom bar and drawers move on springs. A key sinks and its corners round a little while you press it. With animations off in the phone settings, nothing moves.</li>
       <li>Settings, History and backup, Backup and restore has a new row: Export rules as a text file. It writes your app modes, domain rules, lists and a few settings as plain lines. No logs and no personal data. Restore reads it, and it still reads the old backup file.</li>
