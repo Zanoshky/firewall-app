@@ -89,6 +89,15 @@ INDEX = f'''    <p class="kicker">User guide</p>
       {shot("domains", "Your domain rules shows a block list with graph.facebook.com and tiktok.com. The page uses 2 of 3 free rules.", "Your domain rules")}
       {shot("trackers", "Tracker lists shows the groups Harmful sites and Topics to keep away. Each list has a switch. HaGeZi Threats Mini, HaGeZi Fake Shops and Gambling are on.", "Tracker lists")}
     </div>
+    <h2>In the next update</h2>
+    <p>These changes are in Firewall 1.167. They reach you with the next update from Google Play.</p>
+    <ul>
+      <li>Keys, the bottom bar and drawers move on springs. A key sinks and its corners round a little while you press it. With animations off in the phone settings, nothing moves.</li>
+      <li>Settings, History and backup, Backup and restore has a new row: Export rules as a text file. It writes your app modes, domain rules, lists and a few settings as plain lines. No logs and no personal data. Restore reads it, and it still reads the old backup file.</li>
+      <li>App Lock can open with your fingerprint or the screen lock of the phone, as well as the passcode. It is off until you turn it on.</li>
+      <li>On tablets and unfolded phones, Home has two columns and the first setup stays in the middle. On a keyboard, Ctrl with 1 to 4 opens Home, Apps, Activity and Rules, and Ctrl with a comma opens Settings.</li>
+      <li>The weekly summary shows how many lookups Firewall stopped as a number on the app icon.</li>
+    </ul>
     <h2>New in 1.163</h2>
     <ul>
       <li>New: Rule changes. See which app or domain you blocked or allowed, and when. Tap a line, then tap Undo. It works days later and after a restart, also for a whole preset.</li>
@@ -502,10 +511,10 @@ GUIDE = '''    <p class="kicker">Guide</p>
     <dl>
       <dt>Look</dt><dd>Pick Follow the phone, Light, Dark or Black. Black uses true black backgrounds, which save power on OLED screens.</dd>
       <dt>New apps</dt><dd>This row is under Protection. It sets if a new app starts as Filtered or Blocked. It also sets if a blocked app that tries to go online shows a notice with Allow.</dd>
-      <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols. App Lock locks again each time you leave Firewall, also after a restore, a Google Play sheet or a pairing step. Drawers that were open close, and nothing under the lock can be reached.</dd>
+      <dt>App Lock</dt><dd>App Lock asks for a passcode before the app opens. Then a person who holds your phone cannot change your rules. You can use letters, digits and symbols. App Lock locks again each time you leave Firewall, also after a restore, a Google Play sheet or a pairing step. Drawers that were open close, and nothing under the lock can be reached. In the next update, the row Fingerprint or screen lock lets the fingerprint or the screen lock of the phone open the app too. It shows only when the phone has a screen lock, and the passcode always works.</dd>
       <dt>Weekly summary (Pro)</dt><dd>This row is in the group Lock, alerts and backup. One time each week, a notification shows what the firewall stopped. It also shows which tracker companies your apps tried to reach.</dd>
       <dt>Rule changes</dt><dd>This row is under History and backup. It lists what you changed in the rules, newest first, by day: an app that you set to another mode, a preset, what new apps start as, a domain rule and a restored backup. Tap a line to see what it did. Undo puts it back, also days later and after a restart. Undo leaves alone each rule that you changed again later. Search finds a change by the name of an app or a domain. The list keeps the last 300 changes for at most 90 days, only on this phone. It does not list switches such as Tracker blocking or Encrypted lookups. Clear the list empties it, and your rules stay.</dd>
-      <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings and your own DNS address (Pro). The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone.</dd>
+      <dt>Backup and restore</dt><dd>This row is under History and backup. It saves the mode of each app, your domain rules and the tracker lists that you downloaded. It also saves your tracker and encryption settings and your own DNS address (Pro). The file is plain JSON. It does not include your passcode, your activity or your counters. Restore it on this phone or on another phone. In the next update, Export rules as a text file writes the same rules as plain lines that you can read, with no logs, no counters and no own DNS address, and Restore reads that file too. A part that the file leaves out stays as it is on the phone.</dd>
       <dt>Privacy</dt><dd>This row opens its own page. The page shows the promises of Firewall: no ads, no tracking, no analytics, no account, no AI. Then it shows each permission that Firewall asks for, and why. Firewall does not ask for location, contacts, camera or microphone.</dd>
       <dt>Add to Quick Settings</dt><dd>This row is on the Widgets and tiles page. Android asks you to confirm. Then the Firewall tile turns the firewall on or off from the swipe down panel. Under its name, the tile shows its state. Two more tiles, Watch only and Kill switch (Pro), are on the same page. In No VPN mode, the tile does not touch the VPN place of another app. Before Android 13, the page shows the manual procedure: Swipe down two times, tap the pencil and move Firewall into your tiles.</dd>
       <dt>Add the controls widget</dt><dd>This row is on the Widgets and tiles page. It adds a Firewall controls widget with keys for Protection, Watch only and the Kill switch. Watch only and the Kill switch are part of Pro.</dd>
@@ -615,7 +624,7 @@ COOKBOOK = '''    <p class="kicker">Cookbook</p>
     <ol><li>Install Orbot.</li><li>Open its Settings, General. Turn on Power User Mode and Start Orbot on Boot.</li><li>Tap Connect in Orbot and wait for Connected.</li><li>In Orbot 17.9, Connect first asks to set alarms and to run in the background. Allow both.</li><li>In Firewall, turn on Encrypted lookups.</li><li>Open Settings, DNS, DNS rules and turn on Send encrypted lookups through Tor.</li></ol>
     <p>The Pro tour, on the Pro and Insider page in Settings, checks each step for you.</p>
     <h2>Your rules on a new phone</h2>
-    <ol><li>On the old phone, open Settings, History and backup, Backup and restore, and save a backup.</li><li>Copy the file to the new phone.</li><li>On the new phone, open Settings, History and backup, Backup and restore, Restore from file.</li></ol>
+    <ol><li>On the old phone, open Settings, History and backup, Backup and restore, and save a backup.</li><li>Copy the file to the new phone.</li><li>On the new phone, open Settings, History and backup, Backup and restore, Restore from file. The text file from Export rules as a text file works the same way (next update).</li></ol>
     <p>The backup does not include your passcode and your activity.</p>
     <h2>Get Insider Lifetime</h2>
     <ol><li>Open Settings, then Pro and Insider.</li><li>Tap Insider Lifetime.</li><li>Google Play shows the price, 29.99. Confirm in Google Play.</li></ol>
